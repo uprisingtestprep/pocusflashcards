@@ -1,0 +1,3502 @@
+[
+  {
+    "chapter": 1,
+    "front": "What should a focused POCUS question name before scanning?",
+    "back": "The current physiology, the target finding, the required evidence, and what the result could change.",
+    "domain": "foundations",
+    "id": 1
+  },
+  {
+    "chapter": 1,
+    "front": "What does 'point of care' describe?",
+    "back": "A clinical workflow in which the treating clinician acquires, interprets, and integrates the scan, not a particular room, machine, or probe.",
+    "domain": "foundations",
+    "id": 2
+  },
+  {
+    "chapter": 1,
+    "front": "Does one attractive apical view make an examination comprehensive echocardiography?",
+    "back": "No. Comprehensive echocardiography needs broader acquisition, added modalities, systematic quantification, and specialist interpretation.",
+    "domain": "foundations",
+    "id": 3
+  },
+  {
+    "chapter": 1,
+    "front": "List the six steps from question to action.",
+    "back": "Define the question, acquire required views, judge adequacy, interpret within scope, integrate and act, then reassess and document.",
+    "domain": "foundations",
+    "id": 4
+  },
+  {
+    "chapter": 1,
+    "front": "What happens when images are inadequate at the adequacy step?",
+    "back": "The examiner optimizes or escalates instead of forcing a conclusion. The cycle restarts when new information or physiologic change appears.",
+    "domain": "foundations",
+    "id": 5
+  },
+  {
+    "chapter": 1,
+    "front": "Name the four evidence states.",
+    "back": "Positive, negative, limited, and nondiagnostic.",
+    "domain": "foundations",
+    "id": 6
+  },
+  {
+    "chapter": 1,
+    "front": "When is a negative result justified?",
+    "back": "Only when adequate required views were obtained and the examination could detect the target under those conditions.",
+    "domain": "foundations",
+    "id": 7
+  },
+  {
+    "chapter": 1,
+    "front": "Is a nondiagnostic study a negative study?",
+    "back": "No. A nondiagnostic study leaves the original uncertainty in place and needs optimization, repetition, or escalation.",
+    "domain": "foundations",
+    "id": 8
+  },
+  {
+    "chapter": 1,
+    "front": "What does a limited study require in the report?",
+    "back": "It must state exactly what was and was not assessed, and it cannot support the same conclusion as a complete study.",
+    "domain": "foundations",
+    "id": 9
+  },
+  {
+    "chapter": 1,
+    "front": "Is normal the same as nothing seen?",
+    "back": "No. Normal is a positive pattern acquired in an adequate examination. A poor window gives an incomplete result.",
+    "domain": "foundations",
+    "id": 10
+  },
+  {
+    "chapter": 1,
+    "front": "What are the three requirements of adequacy?",
+    "back": "Anatomic identity, technical sufficiency, and sampling sufficiency, each tied to the specific claim.",
+    "domain": "foundations",
+    "id": 11
+  },
+  {
+    "chapter": 1,
+    "front": "What is the minimum dataset?",
+    "back": "The views, landmarks, and dynamic observations defined before scanning that are needed to support the intended conclusion.",
+    "domain": "foundations",
+    "id": 12
+  },
+  {
+    "chapter": 1,
+    "front": "In what order should a POCUS report be worded?",
+    "back": "Describe the image first, give a bounded interpretation second, and connect it to the clinical problem third.",
+    "domain": "foundations",
+    "id": 13
+  },
+  {
+    "chapter": 1,
+    "front": "Which wording is safer: 'not demonstrated' or 'ruled out'?",
+    "back": "'Not demonstrated,' because a focused survey can miss disease outside its sampled sites.",
+    "domain": "foundations",
+    "id": 14
+  },
+  {
+    "chapter": 1,
+    "front": "Are B-lines a standalone diagnosis of cardiogenic pulmonary edema?",
+    "back": "No. B-lines are an artifact pattern and need supporting features and context.",
+    "domain": "foundations",
+    "id": 15
+  },
+  {
+    "chapter": 1,
+    "front": "List the five reasons findings and physiology may disagree.",
+    "back": "Wrong structure or plane, real but unrelated finding, disease outside the sampled region, wrong timing, or an incomplete clinical model.",
+    "domain": "foundations",
+    "id": 16
+  },
+  {
+    "chapter": 1,
+    "front": "How should an unexpected finding outside the question be handled?",
+    "back": "Describe it without an unsupported diagnosis, communicate it to the responsible team, and arrange follow-up.",
+    "domain": "foundations",
+    "id": 17
+  },
+  {
+    "chapter": 1,
+    "front": "What must serial scanning keep comparable?",
+    "back": "The question, patient position, support, window, transducer, intervention timing, and ideally the operator.",
+    "domain": "foundations",
+    "id": 18
+  },
+  {
+    "chapter": 1,
+    "front": "Why does a POCUS conclusion have a time horizon?",
+    "back": "Physiology and conditions change after intake, transport, induction, bleeding, or therapy, so an old scan may no longer be true.",
+    "domain": "foundations",
+    "id": 19
+  },
+  {
+    "chapter": 1,
+    "front": "Should a time-critical airway or hemorrhage wait for a complete scan?",
+    "back": "No. Intervention may be needed before a complete scan, and scanning must not delay correction of an immediately reversible cause.",
+    "domain": "foundations",
+    "id": 20
+  },
+  {
+    "chapter": 1,
+    "front": "What should a focused POCUS note contain?",
+    "back": "The question, examination and operator, views obtained and missed, adequacy, descriptive finding, limitations, integration or escalation, and archive location.",
+    "domain": "foundations",
+    "id": 21
+  },
+  {
+    "chapter": 2,
+    "front": "What two things does the scanner use to place each echo on the screen?",
+    "back": "The time the echo took to return and an assumed speed of sound in soft tissue. Echo strength sets brightness.",
+    "domain": "foundations",
+    "id": 22
+  },
+  {
+    "chapter": 2,
+    "front": "What are the three assumptions that image geometry relies on?",
+    "back": "Sound travels in a straight line, returns from the direction it was sent, and propagates at the expected speed.",
+    "domain": "foundations",
+    "id": 23
+  },
+  {
+    "chapter": 2,
+    "front": "How does wavelength change as frequency rises?",
+    "back": "Wavelength shortens at a given propagation speed. That supports finer axial detail but increases attenuation.",
+    "domain": "foundations",
+    "id": 24
+  },
+  {
+    "chapter": 2,
+    "front": "State the central transducer trade-off.",
+    "back": "Use the highest frequency that still reaches the target with adequate signal.",
+    "domain": "foundations",
+    "id": 25
+  },
+  {
+    "chapter": 2,
+    "front": "What does axial resolution depend on?",
+    "back": "Mainly spatial pulse length. Approximate axial resolution is half the spatial pulse length.",
+    "domain": "foundations",
+    "id": 26
+  },
+  {
+    "chapter": 2,
+    "front": "Where is lateral resolution best?",
+    "back": "Near the narrowest part of the beam, at the focus.",
+    "domain": "foundations",
+    "id": 27
+  },
+  {
+    "chapter": 2,
+    "front": "What is elevational resolution?",
+    "back": "The slice thickness, or the unshown third dimension. Echoes from within that thickness are assigned to the displayed plane.",
+    "domain": "foundations",
+    "id": 28
+  },
+  {
+    "chapter": 2,
+    "front": "Which changes lower frame rate?",
+    "back": "Greater depth, a wider sector, more scan lines, and multiple focal zones.",
+    "domain": "foundations",
+    "id": 29
+  },
+  {
+    "chapter": 2,
+    "front": "Which probe suits superficial pleura, vessels, and airway?",
+    "back": "A high-frequency linear transducer with a broad near-field footprint.",
+    "domain": "foundations",
+    "id": 30
+  },
+  {
+    "chapter": 2,
+    "front": "Which probe fits between ribs for cardiac imaging?",
+    "back": "A phased-array transducer, because of its small footprint and electronically steered sector.",
+    "domain": "foundations",
+    "id": 31
+  },
+  {
+    "chapter": 2,
+    "front": "Why is a preset not proof of optimization?",
+    "back": "It only sets a coherent starting combination of frequency, depth, processing, and dynamic range. Similar names may behave differently on other machines.",
+    "domain": "foundations",
+    "id": 32
+  },
+  {
+    "chapter": 2,
+    "front": "What are the first steps in the nine-step optimization sequence?",
+    "back": "Confirm the transducer and preset, then establish orientation, then set depth.",
+    "domain": "foundations",
+    "id": 33
+  },
+  {
+    "chapter": 2,
+    "front": "What does overall gain do to transmitted acoustic power?",
+    "back": "Nothing. Gain amplifies received signals and is a display control, while acoustic output is separate.",
+    "domain": "foundations",
+    "id": 34
+  },
+  {
+    "chapter": 2,
+    "front": "Why use time-gain compensation sparingly?",
+    "back": "A steep or irregular curve can create a false brightness gradient and hide pathology.",
+    "domain": "foundations",
+    "id": 35
+  },
+  {
+    "chapter": 2,
+    "front": "Where should the focus be placed?",
+    "back": "At or just below the structure of interest. Multiple focal zones may lower frame rate.",
+    "domain": "foundations",
+    "id": 36
+  },
+  {
+    "chapter": 2,
+    "front": "What is the maximum PRF relationship with depth?",
+    "back": "PRFmax is about c / (2d), so greater depth lowers the maximum pulse rate.",
+    "domain": "foundations",
+    "id": 37
+  },
+  {
+    "chapter": 2,
+    "front": "What does acoustic shadowing indicate?",
+    "back": "Reduced signal behind a strongly attenuating or reflecting structure such as bone, calcification, or gas.",
+    "domain": "foundations",
+    "id": 38
+  },
+  {
+    "chapter": 2,
+    "front": "What is posterior enhancement?",
+    "back": "A brighter far field behind a low-attenuation region such as fluid.",
+    "domain": "foundations",
+    "id": 39
+  },
+  {
+    "chapter": 2,
+    "front": "What is a mirror artifact?",
+    "back": "A structure duplicated on the far side of a strong reflector.",
+    "domain": "foundations",
+    "id": 40
+  },
+  {
+    "chapter": 2,
+    "front": "What is anisotropy?",
+    "back": "A dark area created when the beam is not perpendicular to a tissue such as tendon. It changes with probe angle.",
+    "domain": "foundations",
+    "id": 41
+  },
+  {
+    "chapter": 2,
+    "front": "What should you document when quality limits the interpretation?",
+    "back": "The transducer, preset, image quality, optimization steps, the limitation, and a conclusion restricted to the supported finding.",
+    "domain": "foundations",
+    "id": 42
+  },
+  {
+    "chapter": 3,
+    "front": "What are the four links in the orientation chain?",
+    "back": "Probe marker, the direction it faces on the patient, the body plane sampled, and the screen marker.",
+    "domain": "foundations",
+    "id": 43
+  },
+  {
+    "chapter": 3,
+    "front": "How do you confirm orientation before interpreting?",
+    "back": "Touch or move one known side of the probe and confirm the matching side of the image.",
+    "domain": "foundations",
+    "id": 44
+  },
+  {
+    "chapter": 3,
+    "front": "When should the orientation check be repeated?",
+    "back": "After changing probes, presets, machines, or screen conventions.",
+    "domain": "foundations",
+    "id": 45
+  },
+  {
+    "chapter": 3,
+    "front": "Why name a view by anatomy and plane?",
+    "back": "Screen position depends on convention and may not transfer between machines; anatomy and plane are reproducible.",
+    "domain": "foundations",
+    "id": 46
+  },
+  {
+    "chapter": 3,
+    "front": "Which probe movement tips the footprint along its long dimension within the image plane?",
+    "back": "Rocking. The slice stays the same while the angle within the image plane changes.",
+    "domain": "foundations",
+    "id": 47
+  },
+  {
+    "chapter": 3,
+    "front": "Which probe movement sweeps the beam across the short dimension, out of the image plane?",
+    "back": "Tilting or fanning. It changes the slice, moving the image from one level to the next.",
+    "domain": "foundations",
+    "id": 48
+  },
+  {
+    "chapter": 3,
+    "front": "What does rotating the probe do?",
+    "back": "It turns the marker toward a new body axis.",
+    "domain": "foundations",
+    "id": 49
+  },
+  {
+    "chapter": 3,
+    "front": "What can excess probe pressure do to anatomy?",
+    "back": "Compress veins, narrow the inferior vena cava, change soft-tissue depth, and deform the gastric antrum.",
+    "domain": "foundations",
+    "id": 50
+  },
+  {
+    "chapter": 3,
+    "front": "How do you test for a pressure artifact?",
+    "back": "Release pressure periodically; if a vessel or cavity expands, the first appearance was operator-made.",
+    "domain": "foundations",
+    "id": 51
+  },
+  {
+    "chapter": 3,
+    "front": "What is the first fix for poor contact before pressing harder?",
+    "back": "Improve coupling, change position, support the arm, or choose a probe with a better footprint.",
+    "domain": "foundations",
+    "id": 52
+  },
+  {
+    "chapter": 3,
+    "front": "Is a short POCUS exam exempt from ergonomic risk?",
+    "back": "No. Repetition, urgency, and equipment constraints concentrate load, and pain or numbness should prompt early review.",
+    "domain": "foundations",
+    "id": 53
+  },
+  {
+    "chapter": 3,
+    "front": "Which comes first, cleaning or disinfection?",
+    "back": "Cleaning comes first; it removes gel and organic material so disinfection can work.",
+    "domain": "foundations",
+    "id": 54
+  },
+  {
+    "chapter": 3,
+    "front": "What pathway fits a probe used on clean, intact skin only?",
+    "back": "Noncritical device: clean, then low-level disinfection with a compatible method.",
+    "domain": "foundations",
+    "id": 55
+  },
+  {
+    "chapter": 3,
+    "front": "What pathway fits internal or intraoperative probe use?",
+    "back": "Semicritical device: cover, then cleaning and high-level disinfection before reuse.",
+    "domain": "foundations",
+    "id": 56
+  },
+  {
+    "chapter": 3,
+    "front": "Does a probe cover lower the required disinfection level?",
+    "back": "No. Covers can fail, and the probe is reprocessed for its actual contact.",
+    "domain": "foundations",
+    "id": 57
+  },
+  {
+    "chapter": 3,
+    "front": "What sets the disinfection level for a probe?",
+    "back": "The actual clinical contact, not how clean the probe looks.",
+    "domain": "foundations",
+    "id": 58
+  },
+  {
+    "chapter": 3,
+    "front": "What if the intended disinfectant is unavailable?",
+    "back": "Quarantine the probe and obtain an approved pathway; do not substitute an unverified chemical.",
+    "domain": "foundations",
+    "id": 59
+  },
+  {
+    "chapter": 3,
+    "front": "Name the seven documentation fields.",
+    "back": "Indication, acquisition, adequacy, finding, limitation, integration, and provenance.",
+    "domain": "foundations",
+    "id": 60
+  },
+  {
+    "chapter": 3,
+    "front": "Which findings need a saved clip rather than a still?",
+    "back": "Motion-dependent findings such as sliding, valve movement, ventricular contraction, or respiratory variation.",
+    "domain": "foundations",
+    "id": 61
+  },
+  {
+    "chapter": 3,
+    "front": "What should happen to a wrong-patient image?",
+    "back": "Stop adding images, preserve the audit trail, and use the approved correction process without silently relabeling.",
+    "domain": "foundations",
+    "id": 62
+  },
+  {
+    "chapter": 3,
+    "front": "Why is 'limited study' alone a poor note?",
+    "back": "It does not say what is limited, and it invites readers to treat limited as negative.",
+    "domain": "foundations",
+    "id": 63
+  },
+  {
+    "chapter": 4,
+    "front": "What is the first step of the six-phase POCUS workflow?",
+    "back": "Indication: state the focused clinical question, such as whether a large pericardial effusion is visible in adequate views.",
+    "domain": "foundations",
+    "id": 64
+  },
+  {
+    "chapter": 4,
+    "front": "What are the six phases in order?",
+    "back": "Indication, acquisition, adequacy, interpretation, medical decision, and reassessment with closure.",
+    "domain": "foundations",
+    "id": 65
+  },
+  {
+    "chapter": 4,
+    "front": "Why is adequacy called a gate?",
+    "back": "If the views cannot show the target in the correct plane with landmarks, the workflow must not advance to interpretation.",
+    "domain": "foundations",
+    "id": 66
+  },
+  {
+    "chapter": 4,
+    "front": "What is an acquisition contract?",
+    "back": "A brief pre-scan definition of position, required windows, respiratory condition, and adequacy criteria so the dataset cannot shrink silently.",
+    "domain": "foundations",
+    "id": 67
+  },
+  {
+    "chapter": 4,
+    "front": "Name the three levels to keep separate when reporting.",
+    "back": "Observation (what the image shows), pattern (what the observations support), and action (what is done, which needs wider context).",
+    "domain": "foundations",
+    "id": 68
+  },
+  {
+    "chapter": 4,
+    "front": "Is 'right-heart pressure stress' an observation?",
+    "back": "No. It is a pattern. Observations are findings such as RV enlargement, reduced free-wall motion, and septal flattening.",
+    "domain": "foundations",
+    "id": 69
+  },
+  {
+    "chapter": 4,
+    "front": "What are the four evidence states?",
+    "back": "Concordant, discordant, limited, and nondiagnostic.",
+    "domain": "foundations",
+    "id": 70
+  },
+  {
+    "chapter": 4,
+    "front": "What does a discordant result prompt?",
+    "back": "Review of orientation, adequacy, artifacts, timing, alternative diagnoses, and whether the finding is chronic.",
+    "domain": "foundations",
+    "id": 71
+  },
+  {
+    "chapter": 4,
+    "front": "When is gastric ultrasound the right window?",
+    "back": "When the uncertainty is visible antral content or adequacy with doubtful fasting. It does not measure aspiration probability.",
+    "domain": "foundations",
+    "id": 72
+  },
+  {
+    "chapter": 4,
+    "front": "What boundary applies to lung ultrasound?",
+    "back": "It samples pleural and pulmonary patterns and does not replace every cause-specific respiratory test.",
+    "domain": "foundations",
+    "id": 73
+  },
+  {
+    "chapter": 4,
+    "front": "What boundary applies to focused cardiac ultrasound?",
+    "back": "It addresses global size, function, right-heart stress, and pericardial fluid. It is not comprehensive echocardiography.",
+    "domain": "foundations",
+    "id": 74
+  },
+  {
+    "chapter": 4,
+    "front": "Role of airway ultrasound?",
+    "back": "An adjunct for landmarks, cricothyroid membrane, and tube location. It does not replace established airway confirmation.",
+    "domain": "foundations",
+    "id": 75
+  },
+  {
+    "chapter": 4,
+    "front": "What should the probe follow when choosing a domain?",
+    "back": "A short prioritized differential, not the probe already in hand or a familiar protocol.",
+    "domain": "foundations",
+    "id": 76
+  },
+  {
+    "chapter": 4,
+    "front": "How should competing domains be ranked?",
+    "back": "By immediacy, actionability, and access, re-ranking after each decisive result.",
+    "domain": "foundations",
+    "id": 77
+  },
+  {
+    "chapter": 4,
+    "front": "What changes when time is limited?",
+    "back": "Priority and claim size change. The evidence standard for a negative conclusion does not.",
+    "domain": "foundations",
+    "id": 78
+  },
+  {
+    "chapter": 4,
+    "front": "Immediate instability: how should POCUS be used?",
+    "back": "In parallel with treatment, acquiring the single view most likely to reveal a decisive actionable pattern.",
+    "domain": "foundations",
+    "id": 79
+  },
+  {
+    "chapter": 4,
+    "front": "Name the four stop rules.",
+    "back": "Stop when the answer is decisive, when the exam cannot answer, when scanning is unsafe, or when the question has changed.",
+    "domain": "foundations",
+    "id": 80
+  },
+  {
+    "chapter": 4,
+    "front": "What is the correct label when required views are unobtainable?",
+    "back": "Limited or nondiagnostic, never negative. State the missing view.",
+    "domain": "foundations",
+    "id": 81
+  },
+  {
+    "chapter": 4,
+    "front": "How should a partial conclusion be worded?",
+    "back": "Localized to the site, for example no pleural fluid at the scanned right posterolateral site.",
+    "domain": "foundations",
+    "id": 82
+  },
+  {
+    "chapter": 4,
+    "front": "What should be stated before an intervention?",
+    "back": "The expected response if the working mechanism is correct, plus signals for harm, so the repeat view tests a prediction.",
+    "domain": "foundations",
+    "id": 83
+  },
+  {
+    "chapter": 4,
+    "front": "What are the five parts of an auditable decision statement?",
+    "back": "Question, evidence, state, integration, and closure.",
+    "domain": "foundations",
+    "id": 84
+  },
+  {
+    "chapter": 5,
+    "front": "Which transducer is the usual starting choice for adult gastric POCUS?",
+    "back": "A low-frequency curvilinear transducer, which gives the width and depth needed.",
+    "domain": "gastric_ultrasound",
+    "id": 85
+  },
+  {
+    "chapter": 5,
+    "front": "How should overall gain be set for the gastric view?",
+    "back": "So the liver looks medium gray and aortic blood stays dark, with wall detail preserved.",
+    "domain": "gastric_ultrasound",
+    "id": 86
+  },
+  {
+    "chapter": 5,
+    "front": "How deep should the field be set?",
+    "back": "Deep enough to include the aorta or its expected location.",
+    "domain": "gastric_ultrasound",
+    "id": 87
+  },
+  {
+    "chapter": 5,
+    "front": "Where is the probe placed to start the standard view?",
+    "back": "In the epigastrium, sagittal or slightly parasagittal, with the marker toward the head.",
+    "domain": "gastric_ultrasound",
+    "id": 88
+  },
+  {
+    "chapter": 5,
+    "front": "Which organ is the anterior acoustic window?",
+    "back": "The left hepatic lobe.",
+    "domain": "gastric_ultrasound",
+    "id": 89
+  },
+  {
+    "chapter": 5,
+    "front": "Which structures lie posterior to the antrum?",
+    "back": "The pancreas, often visible, with the aorta deeper still.",
+    "domain": "gastric_ultrasound",
+    "id": 90
+  },
+  {
+    "chapter": 5,
+    "front": "Which artery may be seen near the aorta in this plane?",
+    "back": "The superior mesenteric artery, depending on the exact plane.",
+    "domain": "gastric_ultrasound",
+    "id": 91
+  },
+  {
+    "chapter": 5,
+    "front": "Why repeat the scan in right lateral decubitus?",
+    "back": "Liquid becomes more dependent in the antrum, making small volumes more conspicuous.",
+    "domain": "gastric_ultrasound",
+    "id": 92
+  },
+  {
+    "chapter": 5,
+    "front": "What is the goal after turning the patient?",
+    "back": "Reacquire the same anatomical plane, not accept any new round structure.",
+    "domain": "gastric_ultrasound",
+    "id": 93
+  },
+  {
+    "chapter": 5,
+    "front": "How should an examination without RLD be reported?",
+    "back": "As a supine-only or modified study with the limitation stated, not as a complete two-position study.",
+    "domain": "gastric_ultrasound",
+    "id": 94
+  },
+  {
+    "chapter": 5,
+    "front": "What does an empty antrum often look like?",
+    "back": "A layered, target-like or bull's-eye appearance from apposed muscular walls.",
+    "domain": "gastric_ultrasound",
+    "id": 95
+  },
+  {
+    "chapter": 5,
+    "front": "Is an anechoic space automatically clear gastric fluid?",
+    "back": "No. Vessels, gallbladder, cysts, and fluid-filled bowel can mimic a dark lumen.",
+    "domain": "gastric_ultrasound",
+    "id": 96
+  },
+  {
+    "chapter": 5,
+    "front": "What are the four minimum adequacy checks?",
+    "back": "Visible antral circumference, left hepatic lobe, aorta or its location at depth, and balanced gain.",
+    "domain": "gastric_ultrasound",
+    "id": 97
+  },
+  {
+    "chapter": 5,
+    "front": "What does a failed adequacy criterion prove?",
+    "back": "Nothing about abnormality or emptiness. Optimize or escalate, or call the study limited or nondiagnostic.",
+    "domain": "gastric_ultrasound",
+    "id": 98
+  },
+  {
+    "chapter": 5,
+    "front": "How is a technically inadequate study labeled?",
+    "back": "Nondiagnostic, not negative.",
+    "domain": "gastric_ultrasound",
+    "id": 99
+  },
+  {
+    "chapter": 5,
+    "front": "Why can excess gain mislead?",
+    "back": "It fills anechoic structures with echoes and can make clear fluid look particulate.",
+    "domain": "gastric_ultrasound",
+    "id": 100
+  },
+  {
+    "chapter": 5,
+    "front": "What does air do to the gastric view?",
+    "back": "It creates bright echoes, reverberation, and shadowing that can hide the posterior wall and aorta.",
+    "domain": "gastric_ultrasound",
+    "id": 101
+  },
+  {
+    "chapter": 5,
+    "front": "Is Doppler required to identify the antrum?",
+    "back": "No. It is an adjunct for suspected vessels; identity rests on anatomy and multiplanar views.",
+    "domain": "gastric_ultrasound",
+    "id": 102
+  },
+  {
+    "chapter": 5,
+    "front": "Why can heavy probe pressure mislead?",
+    "back": "It deforms the antrum, displaces gas, and changes the apparent area.",
+    "domain": "gastric_ultrasound",
+    "id": 103
+  },
+  {
+    "chapter": 5,
+    "front": "When is quantification unavailable?",
+    "back": "When the plane is oblique, the outer boundary incomplete, or position and phase are wrong.",
+    "domain": "gastric_ultrasound",
+    "id": 104
+  },
+  {
+    "chapter": 5,
+    "front": "What should an archived study show?",
+    "back": "The landmarks that prove identity, with position labeled, preferably as a native clip.",
+    "domain": "gastric_ultrasound",
+    "id": 105
+  },
+  {
+    "chapter": 6,
+    "front": "What does qualitative gastric ultrasound describe?",
+    "back": "The content pattern visible in an adequately identified antrum: empty, clear fluid, thick fluid or solid, or indeterminate. It does not measure aspiration probability.",
+    "domain": "gastric_ultrasound",
+    "id": 106
+  },
+  {
+    "chapter": 6,
+    "front": "What must be true before classifying content?",
+    "back": "The antrum is confidently identified and the wall and lumen are adequately visualized. Without these, classification is premature.",
+    "domain": "gastric_ultrasound",
+    "id": 107
+  },
+  {
+    "chapter": 6,
+    "front": "What defines an empty-appearing antrum?",
+    "back": "An identified antrum with apposed walls and a small or collapsed lumen. An antrum that was not found is not empty.",
+    "domain": "gastric_ultrasound",
+    "id": 108
+  },
+  {
+    "chapter": 6,
+    "front": "What does clear fluid look like in the antrum?",
+    "back": "A distended, homogeneous dark lumen, usually with a visible posterior wall and possible through-transmission.",
+    "domain": "gastric_ultrasound",
+    "id": 109
+  },
+  {
+    "chapter": 6,
+    "front": "What do swallowed bubbles look like in clear gastric fluid?",
+    "back": "Small mobile bright points in dark fluid, often soon after ingestion. They do not make the content solid and should not be mistaken for particulate content.",
+    "domain": "gastric_ultrasound",
+    "id": 110
+  },
+  {
+    "chapter": 6,
+    "front": "What does a frosted-glass pattern suggest?",
+    "back": "Thick or solid-appearing content trapping air, often with ring-down and partial or complete loss of the posterior wall. It is not proof of a particular meal.",
+    "domain": "gastric_ultrasound",
+    "id": 111
+  },
+  {
+    "chapter": 6,
+    "front": "Can ultrasound identify the exact meal or ingestion time?",
+    "back": "No. Appearance changes with composition and time, so describe the pattern without reconstructing the history.",
+    "domain": "gastric_ultrasound",
+    "id": 112
+  },
+  {
+    "chapter": 6,
+    "front": "How should a classification sequence begin?",
+    "back": "Confirm the antrum, then confirm adequacy of wall and lumen before judging distention, background, motion and artifact.",
+    "domain": "gastric_ultrasound",
+    "id": 113
+  },
+  {
+    "chapter": 6,
+    "front": "How does excessive gain mislead?",
+    "back": "It fills a clear lumen with low-level echoes that look particulate. Reduce gain until aortic blood is dark and the liver is medium gray.",
+    "domain": "gastric_ultrasound",
+    "id": 114
+  },
+  {
+    "chapter": 6,
+    "front": "What is the one-variable gain test?",
+    "back": "Change gain while holding position and angle stable. Echoes filling blood, liver and lumen together are display amplification.",
+    "domain": "gastric_ultrasound",
+    "id": 115
+  },
+  {
+    "chapter": 6,
+    "front": "How does reverberation mimic solids?",
+    "back": "Air creates bright interfaces, ring-down and dirty shadowing. If the pattern changes with angle or position, describe artifact and limit the category.",
+    "domain": "gastric_ultrasound",
+    "id": 116
+  },
+  {
+    "chapter": 6,
+    "front": "How can peristalsis mislead?",
+    "back": "A contraction can briefly appose the walls and mimic an empty lumen. Observe through the contraction and classify the repeatable pattern.",
+    "domain": "gastric_ultrasound",
+    "id": 117
+  },
+  {
+    "chapter": 6,
+    "front": "Define grade 0.",
+    "back": "No clear fluid is visible in either the supine or the right lateral decubitus view.",
+    "domain": "gastric_ultrasound",
+    "id": 118
+  },
+  {
+    "chapter": 6,
+    "front": "Define grade 1.",
+    "back": "Clear fluid is not visible supine but becomes visible in right lateral decubitus.",
+    "domain": "gastric_ultrasound",
+    "id": 119
+  },
+  {
+    "chapter": 6,
+    "front": "Define grade 2.",
+    "back": "Clear fluid is visible in both the supine and the right lateral decubitus views.",
+    "domain": "gastric_ultrasound",
+    "id": 120
+  },
+  {
+    "chapter": 6,
+    "front": "Why can a right-lateral-only finding fail to be grade 1?",
+    "back": "If the supine view was inadequate, absence of fluid supine was never established, so the two-position grade is unavailable.",
+    "domain": "gastric_ultrasound",
+    "id": 121
+  },
+  {
+    "chapter": 6,
+    "front": "Should thick or solid content get a clear-fluid grade?",
+    "back": "No. Describe it directly. The clear-fluid grade is not a container for every gastric appearance.",
+    "domain": "gastric_ultrasound",
+    "id": 122
+  },
+  {
+    "chapter": 6,
+    "front": "What does the grade not measure?",
+    "back": "It describes where clear fluid is visible, not aspiration probability, volume or a management instruction.",
+    "domain": "gastric_ultrasound",
+    "id": 123
+  },
+  {
+    "chapter": 6,
+    "front": "What does a nondiagnostic image mean for risk?",
+    "back": "It means ultrasound did not resolve the uncertainty, not that risk is low. Plan for unresolved aspiration risk.",
+    "domain": "gastric_ultrasound",
+    "id": 124
+  },
+  {
+    "chapter": 6,
+    "front": "What are the three levels to keep separate in a report?",
+    "back": "Description of observed morphology, classification of category or grade, and the anesthetic action after integrating the whole patient.",
+    "domain": "gastric_ultrasound",
+    "id": 125
+  },
+  {
+    "chapter": 6,
+    "front": "Does suction after vomiting prove an empty stomach?",
+    "back": "No. A smaller or gas-filled antrum is a new state with limits, and the repeat scan is a new comparison.",
+    "domain": "gastric_ultrasound",
+    "id": 126
+  },
+  {
+    "chapter": 7,
+    "front": "What does antral measurement actually produce?",
+    "back": "A model-based prediction of gastric fluid volume, not a direct measurement of everything in the stomach.",
+    "domain": "gastric_ultrasound",
+    "id": 127
+  },
+  {
+    "chapter": 7,
+    "front": "Which patient position does the adult model require?",
+    "back": "Right lateral decubitus, because the equation was built from RLD cross-sectional area, not supine area.",
+    "domain": "gastric_ultrasound",
+    "id": 128
+  },
+  {
+    "chapter": 7,
+    "front": "Which boundary do calipers follow?",
+    "back": "The outer serosa on both sides, including the full wall thickness.",
+    "domain": "gastric_ultrasound",
+    "id": 129
+  },
+  {
+    "chapter": 7,
+    "front": "How should the AP and CC diameters relate?",
+    "back": "They are perpendicular. AP spans the short axis and CC spans the long axis, both outer serosa to outer serosa.",
+    "domain": "gastric_ultrasound",
+    "id": 130
+  },
+  {
+    "chapter": 7,
+    "front": "Which frame should be frozen for measurement?",
+    "back": "A relaxed, representative frame between contractions, not the largest or smallest moment.",
+    "domain": "gastric_ultrasound",
+    "id": 131
+  },
+  {
+    "chapter": 7,
+    "front": "Ellipse formula for antral cross-sectional area?",
+    "back": "CSA in cm² equals pi times AP times CC divided by 4, with both diameters in centimeters.",
+    "domain": "gastric_ultrasound",
+    "id": 132
+  },
+  {
+    "chapter": 7,
+    "front": "Area for AP 3.0 cm and CC 4.0 cm?",
+    "back": "About 9.42 cm². It is an illustrative calculation, not a risk threshold.",
+    "domain": "gastric_ultrasound",
+    "id": 133
+  },
+  {
+    "chapter": 7,
+    "front": "Adult gastric volume prediction equation?",
+    "back": "Volume in mL equals 27.0 plus 14.6 times RLD CSA minus 1.28 times age in years.",
+    "domain": "gastric_ultrasound",
+    "id": 134
+  },
+  {
+    "chapter": 7,
+    "front": "Predicted volume for a 50-year-old with CSA 9.42 cm²?",
+    "back": "About 100.53 mL, reported as approximately 101 mL by the adult RLD-CSA model.",
+    "domain": "gastric_ultrasound",
+    "id": 135
+  },
+  {
+    "chapter": 7,
+    "front": "Which population was the adult model built for?",
+    "back": "Nonpregnant adults with BMI below 40 kg/m², with predicted fluid volumes from 0 to 500 mL.",
+    "domain": "gastric_ultrasound",
+    "id": 136
+  },
+  {
+    "chapter": 7,
+    "front": "Name settings where the adult model is not validated.",
+    "back": "Pregnancy, children, BMI of 40 kg/m² or higher, altered gastric anatomy, solid content, and out-of-range volumes.",
+    "domain": "gastric_ultrasound",
+    "id": 137
+  },
+  {
+    "chapter": 7,
+    "front": "What should be done with a negative or implausible output?",
+    "back": "Treat it as a signal to audit inputs and applicability, not as a physiologic finding to report.",
+    "domain": "gastric_ultrasound",
+    "id": 138
+  },
+  {
+    "chapter": 7,
+    "front": "Why does a unit error matter so much?",
+    "back": "Area scales with the square of a linear measurement, so millimeters entered as centimeters inflate the result sharply.",
+    "domain": "gastric_ultrasound",
+    "id": 139
+  },
+  {
+    "chapter": 7,
+    "front": "Why is redrawing the same frozen frame weak repeatability?",
+    "back": "It shows tracing consistency only. Reacquiring the view tests identity, plane, frame, boundary, and calipers.",
+    "domain": "gastric_ultrasound",
+    "id": 140
+  },
+  {
+    "chapter": 7,
+    "front": "What does an automatic area display not verify?",
+    "back": "The selected boundary, patient position, gastric identity, frame choice, or model eligibility.",
+    "domain": "gastric_ultrasound",
+    "id": 141
+  },
+  {
+    "chapter": 7,
+    "front": "What should happen if the posterior wall cannot be followed?",
+    "back": "Do not bridge it by imagination. Reacquire the view or record that quantification was not performed.",
+    "domain": "gastric_ultrasound",
+    "id": 142
+  },
+  {
+    "chapter": 7,
+    "front": "Why avoid averaging a contracted and a relaxed frame?",
+    "back": "It hides a technique problem and makes the output look reproducible without being valid.",
+    "domain": "gastric_ultrasound",
+    "id": 143
+  },
+  {
+    "chapter": 7,
+    "front": "What makes serial measurements comparable?",
+    "back": "The same position, orientation, respiratory phase, caliper convention, method, and equation.",
+    "domain": "gastric_ultrasound",
+    "id": 144
+  },
+  {
+    "chapter": 7,
+    "front": "How should a near-threshold estimate be reported?",
+    "back": "As near the boundary, with repeatability stated and combined with symptoms, history, urgency, and consequences.",
+    "domain": "gastric_ultrasound",
+    "id": 145
+  },
+  {
+    "chapter": 7,
+    "front": "How should an unavailable estimate be documented?",
+    "back": "State the reason, such as incomplete wall or inapplicable patient, so a blank is not read as zero.",
+    "domain": "gastric_ultrasound",
+    "id": 146
+  },
+  {
+    "chapter": 7,
+    "front": "What four checks come before the arithmetic?",
+    "back": "Position, identity and plane, relaxed frame with complete outer wall, and model applicability with correct units.",
+    "domain": "gastric_ultrasound",
+    "id": 147
+  },
+  {
+    "chapter": 8,
+    "front": "Why is fasting duration not a direct measure of gastric contents?",
+    "back": "Duration is part of the history. It frames prior probability but does not show what the antrum contains now.",
+    "domain": "gastric_ultrasound",
+    "id": 148
+  },
+  {
+    "chapter": 8,
+    "front": "What is the key question gastric ultrasound should answer?",
+    "back": "Whether the current gastric finding materially changes an already defined perioperative risk assessment or plan.",
+    "domain": "gastric_ultrasound",
+    "id": 149
+  },
+  {
+    "chapter": 8,
+    "front": "When should the decision threshold for acting on a scan be stated?",
+    "back": "Before scanning, and it must remain conditional on the full clinical context, not on one image or volume.",
+    "domain": "gastric_ultrasound",
+    "id": 150
+  },
+  {
+    "chapter": 8,
+    "front": "When may scanning add delay without decision value?",
+    "back": "When no plausible scan result would alter timing, technique, escalation, or preparedness.",
+    "domain": "gastric_ultrasound",
+    "id": 151
+  },
+  {
+    "chapter": 8,
+    "front": "Name the seven steps for integrating a gastric finding.",
+    "back": "Define the question, acquire and archive, classify technical state, describe content and valid model, integrate modifiers, choose a plan, reassess.",
+    "domain": "gastric_ultrasound",
+    "id": 152
+  },
+  {
+    "chapter": 8,
+    "front": "Which step is the hinge of the sequence?",
+    "back": "Classifying the technical state. A finding informs the plan only after its technical state has been named.",
+    "domain": "gastric_ultrasound",
+    "id": 153
+  },
+  {
+    "chapter": 8,
+    "front": "What does an adequate empty-appearing antrum accomplish?",
+    "back": "It may reduce one source of uncertainty. It does not eliminate aspiration risk or cancel other risk factors.",
+    "domain": "gastric_ultrasound",
+    "id": 154
+  },
+  {
+    "chapter": 8,
+    "front": "What is a clear-fluid volume estimate?",
+    "back": "A model output with population and range limits, not a direct measurement.",
+    "domain": "gastric_ultrasound",
+    "id": 155
+  },
+  {
+    "chapter": 8,
+    "front": "Are fasting-population volume percentiles safety thresholds?",
+    "back": "No. They describe selected populations and are not universal aspiration-safety boundaries.",
+    "domain": "gastric_ultrasound",
+    "id": 156
+  },
+  {
+    "chapter": 8,
+    "front": "How should thick or solid-appearing content be reported?",
+    "back": "By its morphology, including wall visibility and artifact limits, not forced into a clear-fluid grade or volume equation.",
+    "domain": "gastric_ultrasound",
+    "id": 157
+  },
+  {
+    "chapter": 8,
+    "front": "List the five reporting states of a gastric examination.",
+    "back": "Not attempted, started but incomplete, technically inadequate, indeterminate despite visualization, and interpretable.",
+    "domain": "gastric_ultrasound",
+    "id": 158
+  },
+  {
+    "chapter": 8,
+    "front": "Is an indeterminate scan the same as a negative scan?",
+    "back": "No. Indeterminate means the scan did not resolve the relevant uncertainty.",
+    "domain": "gastric_ultrasound",
+    "id": 159
+  },
+  {
+    "chapter": 8,
+    "front": "Which state permits a definitive qualitative category?",
+    "back": "Only the interpretable state, and only within the limits of the method.",
+    "domain": "gastric_ultrasound",
+    "id": 160
+  },
+  {
+    "chapter": 8,
+    "front": "Name three mimics that can lead to overcalling a full stomach.",
+    "back": "Intragastric air, bowel gas, and a vessel, gallbladder, cyst, or bowel loop mimicking a dark lumen.",
+    "domain": "gastric_ultrasound",
+    "id": 161
+  },
+  {
+    "chapter": 8,
+    "front": "How can excessive gain mislead?",
+    "back": "It can make clear fluid appear particulate, suggesting solid content that is not there.",
+    "domain": "gastric_ultrasound",
+    "id": 162
+  },
+  {
+    "chapter": 8,
+    "front": "What should happen after a nondiagnostic scan?",
+    "back": "Return to the pretest assessment or choose a more cautious plan, depending on urgency, airway options, and consequences.",
+    "domain": "gastric_ultrasound",
+    "id": 163
+  },
+  {
+    "chapter": 8,
+    "front": "What are the five inputs to the gastric decision?",
+    "back": "Content, quantity, clinical modifiers, urgency, and consequences and options. No single one decides.",
+    "domain": "gastric_ultrasound",
+    "id": 164
+  },
+  {
+    "chapter": 8,
+    "front": "How should symptoms be treated when the antrum looks empty?",
+    "back": "As independent evidence. Preserve the discordance and do not rescan until an image cancels the story.",
+    "domain": "gastric_ultrasound",
+    "id": 165
+  },
+  {
+    "chapter": 8,
+    "front": "Why is a repeat scan justified?",
+    "back": "Only when a new or time-dependent question exists, such as intake, vomiting, symptom change, or changed urgency.",
+    "domain": "gastric_ultrasound",
+    "id": 166
+  },
+  {
+    "chapter": 8,
+    "front": "Does a good outcome prove the preoperative scan was correct?",
+    "back": "No. Judge the decision by what was known at the time, not by outcome alone.",
+    "domain": "gastric_ultrasound",
+    "id": 167
+  },
+  {
+    "chapter": 8,
+    "front": "What should a gastric POCUS note avoid saying?",
+    "back": "Overbroad phrases such as safe stomach, cleared, or no aspiration risk.",
+    "domain": "gastric_ultrasound",
+    "id": 168
+  },
+  {
+    "chapter": 9,
+    "front": "Which assumptions must be checked first in a special population?",
+    "back": "Which assumptions of the standard adult examination remain true for this patient. The answer decides whether to modify, report qualitatively, or stop.",
+    "domain": "gastric_ultrasound",
+    "id": 169
+  },
+  {
+    "chapter": 9,
+    "front": "Adaptation versus extrapolation?",
+    "back": "Adaptation changes how the image is acquired. Extrapolation changes what the image is claimed to mean beyond its validated population, and it requires evidence.",
+    "domain": "gastric_ultrasound",
+    "id": 170
+  },
+  {
+    "chapter": 9,
+    "front": "Can an excellent adapted image validate the adult equation?",
+    "back": "No. It supports anatomy and qualitative morphology, but the population and position still decide which quantitative evidence applies.",
+    "domain": "gastric_ultrasound",
+    "id": 171
+  },
+  {
+    "chapter": 9,
+    "front": "Two separate questions to ask before quantifying?",
+    "back": "Can anatomy and content be assessed qualitatively with confidence? Is there a validated method for this patient, position, content, anatomy, and range?",
+    "domain": "gastric_ultrasound",
+    "id": 172
+  },
+  {
+    "chapter": 9,
+    "front": "Conditions required by the adult cross-sectional area model?",
+    "back": "Nonpregnant adult, BMI below 40 kg/m², right-lateral clear-fluid measurement, usable anatomy, correct technique, and a result within 0 to 500 mL.",
+    "domain": "gastric_ultrasound",
+    "id": 173
+  },
+  {
+    "chapter": 9,
+    "front": "How should a tilted or semirecumbent position be recorded?",
+    "back": "Record the actual position and angle. Do not label it right lateral decubitus merely because the patient was turned somewhat to the right.",
+    "domain": "gastric_ultrasound",
+    "id": 174
+  },
+  {
+    "chapter": 9,
+    "front": "Why do landmarks need rebuilding in pregnancy?",
+    "back": "The gravid uterus changes the relationship among the antrum, liver, and deeper landmarks. Begin with a wider sweep and reduce depth after the antrum is secure.",
+    "domain": "gastric_ultrasound",
+    "id": 175
+  },
+  {
+    "chapter": 9,
+    "front": "Can a pregnancy measurement be entered into the adult equation?",
+    "back": "No. Pregnancy-specific measurements and thresholds belong to their own evidence framework, not the nonpregnant adult model.",
+    "domain": "gastric_ultrasound",
+    "id": 176
+  },
+  {
+    "chapter": 9,
+    "front": "Postpartum assumption to avoid?",
+    "back": "Do not assume delivery instantly restores prepregnancy physiology. Repeat the landmark survey and treat a later scan as a new time-stamped observation.",
+    "domain": "gastric_ultrasound",
+    "id": 177
+  },
+  {
+    "chapter": 9,
+    "front": "First-line probe approach in obesity?",
+    "back": "A lower-frequency curvilinear probe, adequate depth, a single focus near the target, and balanced gain, with a field wide enough to prove antral identity.",
+    "domain": "gastric_ultrasound",
+    "id": 178
+  },
+  {
+    "chapter": 9,
+    "front": "Why release pressure in obesity scanning?",
+    "back": "Firm pressure deforms the antrum, narrows vessels, and can create an apparently empty structure. Confirm the wall stays stable.",
+    "domain": "gastric_ultrasound",
+    "id": 179
+  },
+  {
+    "chapter": 9,
+    "front": "What if only the anterior antral wall is visible?",
+    "back": "Do not classify or measure. Record the target as partially visualized and choose another risk strategy.",
+    "domain": "gastric_ultrasound",
+    "id": 180
+  },
+  {
+    "chapter": 9,
+    "front": "What is the adult model's body mass index boundary?",
+    "back": "Below 40 kg/m². A calculator may accept higher values, but the output lies outside the model's validation.",
+    "domain": "gastric_ultrasound",
+    "id": 181
+  },
+  {
+    "chapter": 9,
+    "front": "How is a child's scan adapted?",
+    "back": "Use an age- and size-appropriate transducer, shallower depth, and a smaller footprint. Confirm antrum and landmarks before interpreting the lumen.",
+    "domain": "gastric_ultrasound",
+    "id": 182
+  },
+  {
+    "chapter": 9,
+    "front": "Can an adult estimate be divided by weight for a child?",
+    "back": "No. Weight-normalizing an adult estimate does not create pediatric validation. Use a validated pediatric method or stay qualitative.",
+    "domain": "gastric_ultrasound",
+    "id": 183
+  },
+  {
+    "chapter": 9,
+    "front": "What should you do if the antrum cannot be confirmed after surgery?",
+    "back": "Do not trace or apply the usual equation. Classify the study as nondiagnostic for standard gastric assessment and seek information or review.",
+    "domain": "gastric_ultrasound",
+    "id": 184
+  },
+  {
+    "chapter": 9,
+    "front": "Does diabetes prove retained gastric content?",
+    "back": "No. Pooled data link it to larger antral measurements in groups, but this does not predict the content of one stomach or an aspiration event.",
+    "domain": "gastric_ultrasound",
+    "id": 185
+  },
+  {
+    "chapter": 9,
+    "front": "What should be recorded for a GLP-1 therapy patient?",
+    "back": "The specific agent, indication, dose, schedule, recent escalation, gastrointestinal symptoms, and the applicable local instruction.",
+    "domain": "gastric_ultrasound",
+    "id": 186
+  },
+  {
+    "chapter": 9,
+    "front": "Is there a universal GLP-1 hold interval?",
+    "back": "No. Guidance differs and evolves, so verify the date, scope, and jurisdiction of any local policy before applying it.",
+    "domain": "gastric_ultrasound",
+    "id": 187
+  },
+  {
+    "chapter": 9,
+    "front": "What does a feeding tube say about gastric content?",
+    "back": "Nothing reliable. A tube does not guarantee an empty stomach, and aspirated output does not prove content is gone.",
+    "domain": "gastric_ultrasound",
+    "id": 188
+  },
+  {
+    "chapter": 9,
+    "front": "What does a documented refusal to quantify represent?",
+    "back": "A completed clinical task. State which assumption blocked estimation and keep the valid qualitative information.",
+    "domain": "gastric_ultrasound",
+    "id": 189
+  },
+  {
+    "chapter": 10,
+    "front": "What does the bat sign consist of?",
+    "back": "Two ribs with acoustic shadows and the pleural line between and slightly deeper than them. It confirms the pleural window, not normal lung.",
+    "domain": "lung_ultrasound",
+    "id": 190
+  },
+  {
+    "chapter": 10,
+    "front": "What does lung sliding look like?",
+    "back": "A fine shimmer or horizontal movement at the pleural line between rib shadows, synchronous with respiration.",
+    "domain": "lung_ultrasound",
+    "id": 191
+  },
+  {
+    "chapter": 10,
+    "front": "Is absent sliding a pneumothorax diagnosis?",
+    "back": "No. Apnea, adhesions, hyperinflation, mainstem intubation, pleurodesis, and technical failure can all cause it.",
+    "domain": "lung_ultrasound",
+    "id": 192
+  },
+  {
+    "chapter": 10,
+    "front": "What are A-lines?",
+    "back": "Bright horizontal repetitions of the pleural line caused by reverberation, evenly spaced and parallel to it.",
+    "domain": "lung_ultrasound",
+    "id": 193
+  },
+  {
+    "chapter": 10,
+    "front": "Can A-lines prove the lung is normal?",
+    "back": "No. They may also appear with overdistension or pneumothorax, and disease away from the pleura can be missed.",
+    "domain": "lung_ultrasound",
+    "id": 194
+  },
+  {
+    "chapter": 10,
+    "front": "What are the four regions of each hemithorax in the eight-zone protocol?",
+    "back": "Upper anterior, lower anterior, upper lateral, and lower lateral or basal.",
+    "domain": "lung_ultrasound",
+    "id": 195
+  },
+  {
+    "chapter": 10,
+    "front": "Where does the lateral zone lie in a supine patient?",
+    "back": "Between the anterior and posterior axillary lines.",
+    "domain": "lung_ultrasound",
+    "id": 196
+  },
+  {
+    "chapter": 10,
+    "front": "What is the micro-sequence at each zone?",
+    "back": "Identify ribs, center the pleural line, assess sliding, name the dominant artifact, sweep the zone, and archive a clip with adequacy.",
+    "domain": "lung_ultrasound",
+    "id": 197
+  },
+  {
+    "chapter": 10,
+    "front": "What does a seashore pattern on M-mode suggest?",
+    "back": "Motion at the sampled point. Identify the pleural line in B-mode first.",
+    "domain": "lung_ultrasound",
+    "id": 198
+  },
+  {
+    "chapter": 10,
+    "front": "What does a barcode pattern on M-mode record?",
+    "back": "No detectable motion under those conditions. It is not a pneumothorax diagnosis by itself.",
+    "domain": "lung_ultrasound",
+    "id": 199
+  },
+  {
+    "chapter": 10,
+    "front": "What is lung pulse?",
+    "back": "Subtle pleural movement transmitted from cardiac activity when local ventilation is absent or markedly reduced.",
+    "domain": "lung_ultrasound",
+    "id": 200
+  },
+  {
+    "chapter": 10,
+    "front": "What is the curtain sign?",
+    "back": "Aerated lung sweeping across the upper abdominal window with respiration at the diaphragm.",
+    "domain": "lung_ultrasound",
+    "id": 201
+  },
+  {
+    "chapter": 10,
+    "front": "Why can a mirror artifact mislead at the base?",
+    "back": "It places liver-like echoes above a strong diaphragmatic reflector. Do not diagnose consolidation from one duplicated pattern.",
+    "domain": "lung_ultrasound",
+    "id": 202
+  },
+  {
+    "chapter": 10,
+    "front": "Which transducer suits the lung base and diaphragm?",
+    "back": "A curvilinear or phased-array transducer, which gives more depth and a wider field than a linear probe.",
+    "domain": "lung_ultrasound",
+    "id": 203
+  },
+  {
+    "chapter": 10,
+    "front": "What do the 0, 1, and 2 technical confidence grades mean?",
+    "back": "0 not obtained, 1 limited, 2 adequate. They describe image quality, not disease severity.",
+    "domain": "lung_ultrasound",
+    "id": 204
+  },
+  {
+    "chapter": 10,
+    "front": "How is a zone with subcutaneous emphysema recorded?",
+    "back": "As nondiagnostic, because the pleural line cannot be shown. Do not infer sliding or pneumothorax.",
+    "domain": "lung_ultrasound",
+    "id": 205
+  },
+  {
+    "chapter": 10,
+    "front": "Why avoid writing lungs clear after a narrow scan?",
+    "back": "It implies complete assessment and disease exclusion beyond the sampled pleural surfaces.",
+    "domain": "lung_ultrasound",
+    "id": 206
+  },
+  {
+    "chapter": 10,
+    "front": "What should follow restored sliding after tube repositioning?",
+    "back": "Regional inflation probably improved, but tube depth and other pathology still need standard confirmation.",
+    "domain": "lung_ultrasound",
+    "id": 207
+  },
+  {
+    "chapter": 10,
+    "front": "How many items are on the pleural examination time-out?",
+    "back": "Ten, ending with clips that show the dynamic sign and anatomical context.",
+    "domain": "lung_ultrasound",
+    "id": 208
+  },
+  {
+    "chapter": 10,
+    "front": "Why sweep through a zone rather than sample one interspace?",
+    "back": "Focal abnormalities can sit beside normal aerated lung and be missed by a single point.",
+    "domain": "lung_ultrasound",
+    "id": 209
+  },
+  {
+    "chapter": 10,
+    "front": "What does a supine anterior survey fail to cover?",
+    "back": "Posterior and dependent regions, so dependent consolidation or fluid cannot be excluded without naming them unexamined.",
+    "domain": "lung_ultrasound",
+    "id": 210
+  },
+  {
+    "chapter": 11,
+    "front": "What five features define a true B-line?",
+    "back": "It begins at the pleural line, is bright and narrow at origin, reaches the bottom of the image, erases A-lines, and moves with sliding when present.",
+    "domain": "lung_ultrasound",
+    "id": 211
+  },
+  {
+    "chapter": 11,
+    "front": "What is the first step before counting any vertical artifact?",
+    "back": "Identify the pleural line between two ribs and confirm the artifact arises from it and reaches the far field.",
+    "domain": "lung_ultrasound",
+    "id": 212
+  },
+  {
+    "chapter": 11,
+    "front": "How should a short near-field comet tail be handled?",
+    "back": "Do not count it as a B-line. Describe it as a vertical artifact not meeting full criteria or call the site indeterminate.",
+    "domain": "lung_ultrasound",
+    "id": 213
+  },
+  {
+    "chapter": 11,
+    "front": "What can mimic a B-line but not arise from pleura?",
+    "back": "Superficial fascia, dressings, gel, a rib edge, and subcutaneous emphysema can all produce vertical echoes.",
+    "domain": "lung_ultrasound",
+    "id": 214
+  },
+  {
+    "chapter": 11,
+    "front": "How is a zone with merged, inseparable B-lines recorded?",
+    "back": "As confluent, with extent and pleural origin described. Do not estimate a count of hidden lines.",
+    "domain": "lung_ultrasound",
+    "id": 215
+  },
+  {
+    "chapter": 11,
+    "front": "What four categories describe B-line burden at each site?",
+    "back": "Absent, discrete and countable, numerous, or confluent.",
+    "domain": "lung_ultrasound",
+    "id": 216
+  },
+  {
+    "chapter": 11,
+    "front": "What pleural features support a hydrostatic pattern when the clinical picture agrees?",
+    "back": "A bilateral, fairly homogeneous distribution with a smooth pleural line.",
+    "domain": "lung_ultrasound",
+    "id": 217
+  },
+  {
+    "chapter": 11,
+    "front": "What features shift a pattern toward an inflammatory or injury process?",
+    "back": "Patchy distribution, spared areas, an irregular pleural line, or subpleural consolidation.",
+    "domain": "lung_ultrasound",
+    "id": 218
+  },
+  {
+    "chapter": 11,
+    "front": "Do B-lines identify the cause of lung disease?",
+    "back": "No. They are nonspecific, and cardiogenic edema, noncardiogenic edema, pneumonia, contusion, and fibrosis overlap.",
+    "domain": "lung_ultrasound",
+    "id": 219
+  },
+  {
+    "chapter": 11,
+    "front": "What part of the lung does lung ultrasound sample?",
+    "back": "Only the peripheral lung. Disease that does not reach the pleural surface can be missed.",
+    "domain": "lung_ultrasound",
+    "id": 220
+  },
+  {
+    "chapter": 11,
+    "front": "Why is position recorded for every lung scan?",
+    "back": "Dependent zones hold more artifacts, and supine and upright positions change which regions are dependent.",
+    "domain": "lung_ultrasound",
+    "id": 221
+  },
+  {
+    "chapter": 11,
+    "front": "How can image settings alter B-line appearance?",
+    "back": "Gain, harmonics, compounding, smoothing, depth, field width, and footprint can create, hide, or merge lines.",
+    "domain": "lung_ultrasound",
+    "id": 222
+  },
+  {
+    "chapter": 11,
+    "front": "What must be matched before comparing serial B-line scans?",
+    "back": "Position, zones, probe, preset, depth, gain, ventilatory conditions, and timing relative to the intervention.",
+    "domain": "lung_ultrasound",
+    "id": 223
+  },
+  {
+    "chapter": 11,
+    "front": "Can a falling B-line burden prove the original cause or total body water change?",
+    "back": "No. It may support improved aeration in context but does not prove mechanism or a change in total body water.",
+    "domain": "lung_ultrasound",
+    "id": 224
+  },
+  {
+    "chapter": 11,
+    "front": "Can protocol thresholds be transferred between B-line scoring methods?",
+    "back": "No. Zones, probes, and handling of confluence differ, so a count must stay attached to its method.",
+    "domain": "lung_ultrasound",
+    "id": 225
+  },
+  {
+    "chapter": 11,
+    "front": "Does severe hypoxemia require many B-lines?",
+    "back": "No. It can occur with few lines, as in pneumothorax, mainstem intubation, embolic disease, or focal consolidation.",
+    "domain": "lung_ultrasound",
+    "id": 226
+  },
+  {
+    "chapter": 11,
+    "front": "How should marked B-line asymmetry change the working diagnosis?",
+    "back": "It argues against reflex generalized fluid overload. Check matched technique, then look for consolidation, effusion, and pleural change.",
+    "domain": "lung_ultrasound",
+    "id": 227
+  },
+  {
+    "chapter": 11,
+    "front": "What should be done with an inaccessible zone in the report?",
+    "back": "State it as not assessable. Never record it as negative.",
+    "domain": "lung_ultrasound",
+    "id": 228
+  },
+  {
+    "chapter": 11,
+    "front": "What should be checked when automated software reports a B-line count?",
+    "back": "Confirm correct pleural identification, preserve the native clip, and record the software version before using the number.",
+    "domain": "lung_ultrasound",
+    "id": 229
+  },
+  {
+    "chapter": 11,
+    "front": "What are the three statements to separate before reporting?",
+    "back": "The direct artifact pattern, the differential it modifies, and the action chosen by the team.",
+    "domain": "lung_ultrasound",
+    "id": 230
+  },
+  {
+    "chapter": 11,
+    "front": "What should be avoided in the written report when the finding is an artifact pattern?",
+    "back": "Avoid writing pulmonary edema. Describe the interstitial artifact pattern and leave etiology to clinical integration.",
+    "domain": "lung_ultrasound",
+    "id": 231
+  },
+  {
+    "chapter": 12,
+    "front": "What does consolidation mean on lung ultrasound?",
+    "back": "De-aerated, tissue-like lung that the beam can enter. It describes a physical state, not a cause such as pneumonia.",
+    "domain": "lung_ultrasound",
+    "id": 232
+  },
+  {
+    "chapter": 12,
+    "front": "Which two stages make up a consolidation examination?",
+    "back": "First find and characterize the region, then integrate its behavior, distribution, associated signs, and response to an intervention.",
+    "domain": "lung_ultrasound",
+    "id": 233
+  },
+  {
+    "chapter": 12,
+    "front": "What is the shred sign?",
+    "back": "A ragged deep edge at the transition from aerated lung to de-aerated tissue-like lung.",
+    "domain": "lung_ultrasound",
+    "id": 234
+  },
+  {
+    "chapter": 12,
+    "front": "Why locate the diaphragm before naming basal tissue lung?",
+    "back": "Liver and spleen can look like consolidated lung. The tissue must lie above a secure diaphragm.",
+    "domain": "lung_ultrasound",
+    "id": 235
+  },
+  {
+    "chapter": 12,
+    "front": "What should you do if the diaphragm boundary stays uncertain?",
+    "back": "Report the basal view as limited and use another window or modality rather than naming consolidation or effusion.",
+    "domain": "lung_ultrasound",
+    "id": 236
+  },
+  {
+    "chapter": 12,
+    "front": "Which consolidation does ultrasound see?",
+    "back": "Only consolidation that reaches the pleura or is connected to it through an acoustic window such as fluid.",
+    "domain": "lung_ultrasound",
+    "id": 237
+  },
+  {
+    "chapter": 12,
+    "front": "What is the correct wording for a negative peripheral survey?",
+    "back": "No peripheral consolidation seen in the scanned zones. Saying no pneumonia exceeds what a surface scan can support.",
+    "domain": "lung_ultrasound",
+    "id": 238
+  },
+  {
+    "chapter": 12,
+    "front": "What is a dynamic air bronchogram?",
+    "back": "Bright branching air that visibly moves deeper into the airways with respiration. It supports airway patency and pneumonia-pattern disease.",
+    "domain": "lung_ultrasound",
+    "id": 239
+  },
+  {
+    "chapter": 12,
+    "front": "What is a static air bronchogram?",
+    "back": "Bright branching air with no convincing respiratory progression. It can occur in atelectasis but is not specific.",
+    "domain": "lung_ultrasound",
+    "id": 240
+  },
+  {
+    "chapter": 12,
+    "front": "What do you report when bronchogram motion cannot be judged?",
+    "back": "Indeterminate motion, after optimizing the view and recording a longer clip.",
+    "domain": "lung_ultrasound",
+    "id": 241
+  },
+  {
+    "chapter": 12,
+    "front": "Why can a still image not show a dynamic bronchogram?",
+    "back": "A single frame shows branching air but not movement, so cine through several breaths is required.",
+    "domain": "lung_ultrasound",
+    "id": 242
+  },
+  {
+    "chapter": 12,
+    "front": "How do you separate probe motion from bronchogram motion?",
+    "back": "Stabilize the probe, keep a fixed rib or pleural landmark in view, and record several respiratory cycles.",
+    "domain": "lung_ultrasound",
+    "id": 243
+  },
+  {
+    "chapter": 12,
+    "front": "How does a fluid bronchogram appear?",
+    "back": "As anechoic or hypoechoic branching tubes, which must be separated from vessels by following branches in more than one plane.",
+    "domain": "lung_ultrasound",
+    "id": 244
+  },
+  {
+    "chapter": 12,
+    "front": "What does compression atelectasis beside pleural fluid look like?",
+    "back": "A smooth, tongue-like or wedge-shaped tissue-like region that moves with respiration inside or beside the fluid.",
+    "domain": "lung_ultrasound",
+    "id": 245
+  },
+  {
+    "chapter": 12,
+    "front": "Which features favor atelectasis over pneumonia pattern?",
+    "back": "Dependent distribution, volume loss, smooth margin, static bronchograms, and change after positioning or recruitment.",
+    "domain": "lung_ultrasound",
+    "id": 246
+  },
+  {
+    "chapter": 12,
+    "front": "Which features favor pneumonia-pattern consolidation?",
+    "back": "Irregular boundary, dynamic bronchograms, focal adjacent B-lines, pleural irregularity, and limited immediate reversibility.",
+    "domain": "lung_ultrasound",
+    "id": 247
+  },
+  {
+    "chapter": 12,
+    "front": "What must be recorded to make a repeat scan comparable?",
+    "back": "Same side, zone, plane, depth, patient position, and ventilatory phase, plus the intervention and elapsed interval.",
+    "domain": "lung_ultrasound",
+    "id": 248
+  },
+  {
+    "chapter": 12,
+    "front": "What does reaeration after recruitment show?",
+    "back": "It supports reversible collapse. Failure to change does not by itself prove infection or irreversible disease.",
+    "domain": "lung_ultrasound",
+    "id": 249
+  },
+  {
+    "chapter": 12,
+    "front": "What should a failed response to recruitment prompt?",
+    "back": "Reopen the differential and consider other imaging or bronchoscopy rather than repeating the same recruitment.",
+    "domain": "lung_ultrasound",
+    "id": 250
+  },
+  {
+    "chapter": 12,
+    "front": "Does finding pleural fluid or tissue-like lung authorize drainage or biopsy?",
+    "back": "No. Procedures need a dedicated safety assessment, operator competence, local policy, and consent.",
+    "domain": "lung_ultrasound",
+    "id": 251
+  },
+  {
+    "chapter": 12,
+    "front": "Why is extent on ultrasound not a measure of severity?",
+    "back": "Visible extent reflects accessible pleural contact and plane, not total disease volume, so oxygenation and physiology are assessed separately.",
+    "domain": "lung_ultrasound",
+    "id": 252
+  },
+  {
+    "chapter": 13,
+    "front": "What two organs mark the abdominal side of the diaphragm?",
+    "back": "Liver on the right and spleen on the left. Find the organ first, then the bright curving diaphragm above it.",
+    "domain": "lung_ultrasound",
+    "id": 253
+  },
+  {
+    "chapter": 13,
+    "front": "Rule that separates pleural fluid from ascites?",
+    "back": "Fluid above the diaphragm is pleural; fluid below it is abdominal.",
+    "domain": "lung_ultrasound",
+    "id": 254
+  },
+  {
+    "chapter": 13,
+    "front": "What is the spine sign?",
+    "back": "Vertebral echoes extending cephalad above the diaphragm, seen when fluid or tissue-like lung provides an acoustic window.",
+    "domain": "lung_ultrasound",
+    "id": 255
+  },
+  {
+    "chapter": 13,
+    "front": "Why does normally aerated lung hide the thoracic spine?",
+    "back": "Air in aerated lung blocks the beam, so spine echoes above the diaphragm normally are not seen.",
+    "domain": "lung_ultrasound",
+    "id": 256
+  },
+  {
+    "chapter": 13,
+    "front": "First probe position for a pleural scan?",
+    "back": "Posterolaterally at the base, marker orientation consistent, with enough depth to show spine, diaphragm, organ, and lung.",
+    "domain": "lung_ultrasound",
+    "id": 257
+  },
+  {
+    "chapter": 13,
+    "front": "What can a frozen frame hide?",
+    "back": "The diaphragm and compressed-lung motion; save cine clips through respiration.",
+    "domain": "lung_ultrasound",
+    "id": 258
+  },
+  {
+    "chapter": 13,
+    "front": "Which four fluid appearances should be described?",
+    "back": "Anechoic, complex nonseptated, complex septated, and loculated.",
+    "domain": "lung_ultrasound",
+    "id": 259
+  },
+  {
+    "chapter": 13,
+    "front": "Can echogenicity identify blood, pus, or exudate?",
+    "back": "No. Appearance modifies the differential but does not establish composition.",
+    "domain": "lung_ultrasound",
+    "id": 260
+  },
+  {
+    "chapter": 13,
+    "front": "What should you do if the diaphragm cannot be followed?",
+    "back": "Call the location uncertain, report the view as limited, change window or position, or use another modality.",
+    "domain": "lung_ultrasound",
+    "id": 261
+  },
+  {
+    "chapter": 13,
+    "front": "Why does low gain create a trap near the liver or spleen?",
+    "back": "It can turn the organ black and remove the main landmark. Raise gain until tissue texture is visible.",
+    "domain": "lung_ultrasound",
+    "id": 262
+  },
+  {
+    "chapter": 13,
+    "front": "How do you separate compressed lung from a mass?",
+    "back": "Look for respiratory motion, continuity with lung, bronchograms, and floating within the fluid.",
+    "domain": "lung_ultrasound",
+    "id": 263
+  },
+  {
+    "chapter": 13,
+    "front": "What are the three tiers of estimating effusion size?",
+    "back": "Qualitative category, standardized depth or area, and a restricted volume model used only within validated conditions.",
+    "domain": "lung_ultrasound",
+    "id": 264
+  },
+  {
+    "chapter": 13,
+    "front": "What invalidates an exact volume estimate?",
+    "back": "Loculation, complex fluid, or a different position from the validated protocol.",
+    "domain": "lung_ultrasound",
+    "id": 265
+  },
+  {
+    "chapter": 13,
+    "front": "Is a single depth a volume?",
+    "back": "No. A single depth is not total effusion volume.",
+    "domain": "lung_ultrasound",
+    "id": 266
+  },
+  {
+    "chapter": 13,
+    "front": "Why can fluid look deeper after turning the patient?",
+    "back": "Free fluid redistributes with gravity, so depth changes without a change in volume.",
+    "domain": "lung_ultrasound",
+    "id": 267
+  },
+  {
+    "chapter": 13,
+    "front": "What must be matched for a reliable follow-up measurement?",
+    "back": "Side, position, probe plane, landmark, respiratory phase, and measurement method.",
+    "domain": "lung_ultrasound",
+    "id": 268
+  },
+  {
+    "chapter": 13,
+    "front": "How does loculated fluid behave with position change?",
+    "back": "It tends to keep a fixed shape rather than layering freely, though adhesions can also limit movement.",
+    "domain": "lung_ultrasound",
+    "id": 269
+  },
+  {
+    "chapter": 13,
+    "front": "Does a diagnostic skin mark authorize drainage?",
+    "back": "No. A procedure needs its own real-time assessment in the intended position and time.",
+    "domain": "lung_ultrasound",
+    "id": 270
+  },
+  {
+    "chapter": 13,
+    "front": "What does a smaller space after drainage not prove?",
+    "back": "Complete drainage, procedural success, or symptom resolution.",
+    "domain": "lung_ultrasound",
+    "id": 271
+  },
+  {
+    "chapter": 13,
+    "front": "How should a postprocedure scan be documented?",
+    "back": "As a new time-stamped examination, not an edit of the baseline.",
+    "domain": "lung_ultrasound",
+    "id": 272
+  },
+  {
+    "chapter": 13,
+    "front": "What should the report say when boundaries are insecure?",
+    "back": "Name a candidate basal fluid space, state the missing boundary, and call the study limited.",
+    "domain": "lung_ultrasound",
+    "id": 273
+  },
+  {
+    "chapter": 14,
+    "front": "What does sliding, a lung pulse, or a true B-line exclude?",
+    "back": "Pneumothorax directly beneath the probe at that location, not elsewhere on the hemithorax.",
+    "domain": "lung_ultrasound",
+    "id": 274
+  },
+  {
+    "chapter": 14,
+    "front": "What is the pleural line?",
+    "back": "The bright line between and deep to two rib shadows, where visceral and parietal pleura meet.",
+    "domain": "lung_ultrasound",
+    "id": 275
+  },
+  {
+    "chapter": 14,
+    "front": "Where do you start scanning in a supine patient?",
+    "back": "Anteriorly, the least dependent region where pleural air collects, then extend laterally by suspicion.",
+    "domain": "lung_ultrasound",
+    "id": 276
+  },
+  {
+    "chapter": 14,
+    "front": "What is the seashore sign?",
+    "back": "In M-mode, parallel superficial lines above a granular pattern from the lung below, showing normal sliding.",
+    "domain": "lung_ultrasound",
+    "id": 277
+  },
+  {
+    "chapter": 14,
+    "front": "What is the barcode sign?",
+    "back": "Parallel lines through the whole M-mode field, showing absent motion along that line. It does not name the cause.",
+    "domain": "lung_ultrasound",
+    "id": 278
+  },
+  {
+    "chapter": 14,
+    "front": "What is a lung pulse?",
+    "back": "Cardiac-synchronous pleural movement that supports pleural apposition, most useful when ventilation is low or absent.",
+    "domain": "lung_ultrasound",
+    "id": 279
+  },
+  {
+    "chapter": 14,
+    "front": "Where does a true B-line arise?",
+    "back": "At the pleural line, extending to the bottom of the display, erasing A-lines and moving with sliding.",
+    "domain": "lung_ultrasound",
+    "id": 280
+  },
+  {
+    "chapter": 14,
+    "front": "What is a lung point?",
+    "back": "A respiratory transition where non-sliding pleura alternates with normally apposed, sliding lung.",
+    "domain": "lung_ultrasound",
+    "id": 281
+  },
+  {
+    "chapter": 14,
+    "front": "Does failing to find a lung point exclude pneumothorax?",
+    "back": "No. A very large or small, loculated, or adhesion-limited collection may offer no accessible transition.",
+    "domain": "lung_ultrasound",
+    "id": 282
+  },
+  {
+    "chapter": 14,
+    "front": "Name causes of absent sliding other than air.",
+    "back": "Apnea, low tidal volume, mainstem intubation, adhesions or pleurodesis, hyperinflation, fibrosis, contusion, consolidation.",
+    "domain": "lung_ultrasound",
+    "id": 283
+  },
+  {
+    "chapter": 14,
+    "front": "What mimics a false lung point?",
+    "back": "Cardiac impulse, a rib edge, a skin fold, the diaphragm, a pathology boundary, or probe rocking.",
+    "domain": "lung_ultrasound",
+    "id": 284
+  },
+  {
+    "chapter": 14,
+    "front": "Absent sliding with a visible lung pulse suggests what?",
+    "back": "Pleural apposition persists, so look for airway or ventilation causes such as mainstem intubation.",
+    "domain": "lung_ultrasound",
+    "id": 285
+  },
+  {
+    "chapter": 14,
+    "front": "What is expected over the nonventilated lung in one-lung ventilation?",
+    "back": "Absent or reduced sliding with a lung pulse still present.",
+    "domain": "lung_ultrasound",
+    "id": 286
+  },
+  {
+    "chapter": 14,
+    "front": "Why is subcutaneous emphysema a problem?",
+    "back": "It obscures ribs and pleural line, so the site is nondiagnostic and absent sliding cannot be reported.",
+    "domain": "lung_ultrasound",
+    "id": 287
+  },
+  {
+    "chapter": 14,
+    "front": "Why is M-mode only an adjunct?",
+    "back": "It records motion along one line, so it needs secure B-mode pleural anatomy first.",
+    "domain": "lung_ultrasound",
+    "id": 288
+  },
+  {
+    "chapter": 14,
+    "front": "Pooled sensitivity and specificity of ultrasound in hospital trauma?",
+    "back": "Sensitivity 0.83 and specificity 0.99 in a 2024 meta-analysis.",
+    "domain": "lung_ultrasound",
+    "id": 289
+  },
+  {
+    "chapter": 14,
+    "front": "Pooled sensitivity and specificity in prehospital trauma?",
+    "back": "Sensitivity 29% and specificity 98% in a 2025 meta-analysis, so estimates are not interchangeable.",
+    "domain": "lung_ultrasound",
+    "id": 290
+  },
+  {
+    "chapter": 14,
+    "front": "What should an unstable patient with suspected tension physiology receive?",
+    "back": "Immediate emergency treatment. Ultrasound must not delay it.",
+    "domain": "lung_ultrasound",
+    "id": 291
+  },
+  {
+    "chapter": 14,
+    "front": "What does a negative limited scan not rule out?",
+    "back": "Small, loculated, or occult pneumothorax outside the scanned zones.",
+    "domain": "lung_ultrasound",
+    "id": 292
+  },
+  {
+    "chapter": 14,
+    "front": "How should a focused normal scan be reported?",
+    "back": "Name the sites with sliding and B-lines, and list unscanned zones as not assessed.",
+    "domain": "lung_ultrasound",
+    "id": 293
+  },
+  {
+    "chapter": 14,
+    "front": "What must you do after decompression or tube repositioning?",
+    "back": "Repeat the same sites, record the interval, and reassess the whole physiology.",
+    "domain": "lung_ultrasound",
+    "id": 294
+  },
+  {
+    "chapter": 15,
+    "front": "What is basic cardiac POCUS?",
+    "back": "A focused diagnostic procedure by the treating clinician answering defined qualitative questions. It is not comprehensive echocardiography.",
+    "domain": "cardiac_ultrasound",
+    "id": 295
+  },
+  {
+    "chapter": 15,
+    "front": "Name the four core basic cardiac views.",
+    "back": "Parasternal long axis, parasternal short axis, apical four chamber, and subcostal four chamber.",
+    "domain": "cardiac_ultrasound",
+    "id": 296
+  },
+  {
+    "chapter": 15,
+    "front": "What does a missing view mean?",
+    "back": "Missing evidence. It is nondiagnostic and must never silently become a normal result.",
+    "domain": "cardiac_ultrasound",
+    "id": 297
+  },
+  {
+    "chapter": 15,
+    "front": "Which transducer and preset are used?",
+    "back": "A phased-array transducer with the cardiac preset.",
+    "domain": "cardiac_ultrasound",
+    "id": 298
+  },
+  {
+    "chapter": 15,
+    "front": "Which positions help parasternal and apical windows?",
+    "back": "Left lateral decubitus and left arm abduction often improve them.",
+    "domain": "cardiac_ultrasound",
+    "id": 299
+  },
+  {
+    "chapter": 15,
+    "front": "Where is the probe placed for parasternal long axis?",
+    "back": "At the left sternal border, searching nearby interspaces, with the beam through the long axis of the LV.",
+    "domain": "cardiac_ultrasound",
+    "id": 300
+  },
+  {
+    "chapter": 15,
+    "front": "How do you reach parasternal short axis?",
+    "back": "From a centered long axis, rotate about a quarter turn and tilt from base toward apex.",
+    "domain": "cardiac_ultrasound",
+    "id": 301
+  },
+  {
+    "chapter": 15,
+    "front": "What defines a good midventricular short-axis view?",
+    "back": "A near-circular LV with both papillary muscles and a crescentic RV.",
+    "domain": "cardiac_ultrasound",
+    "id": 302
+  },
+  {
+    "chapter": 15,
+    "front": "What do an oval LV and one papillary muscle suggest?",
+    "back": "An oblique plane or the wrong level.",
+    "domain": "cardiac_ultrasound",
+    "id": 303
+  },
+  {
+    "chapter": 15,
+    "front": "Where should the true apex lie in the apical four chamber view?",
+    "back": "At the top of the sector, with a long, tapered LV.",
+    "domain": "cardiac_ultrasound",
+    "id": 304
+  },
+  {
+    "chapter": 15,
+    "front": "How do you fix a short, round LV in the apical view?",
+    "back": "Slide laterally or inferiorly toward the true apex to remove foreshortening.",
+    "domain": "cardiac_ultrasound",
+    "id": 305
+  },
+  {
+    "chapter": 15,
+    "front": "Why is the liver used in the subcostal view?",
+    "back": "It serves as an acoustic window, with the probe below the xiphoid and the beam flattened toward the left shoulder.",
+    "domain": "cardiac_ultrasound",
+    "id": 306
+  },
+  {
+    "chapter": 15,
+    "front": "What does each probe movement change?",
+    "back": "Slide changes the window, rotate the axis, tilt the level, and rock the centering.",
+    "domain": "cardiac_ultrasound",
+    "id": 307
+  },
+  {
+    "chapter": 15,
+    "front": "What does foreshortening do to LV appearance?",
+    "back": "It makes the LV look short, vigorous, and distorted in relative chamber size.",
+    "domain": "cardiac_ultrasound",
+    "id": 308
+  },
+  {
+    "chapter": 15,
+    "front": "How do you tell pericardial from pleural fluid in PLAX?",
+    "back": "Pericardial fluid lies anterior to the descending thoracic aorta, and pleural fluid lies posterior to it.",
+    "domain": "cardiac_ultrasound",
+    "id": 309
+  },
+  {
+    "chapter": 15,
+    "front": "What happens when gain is too high?",
+    "back": "The chambers fill with noise and cavities appear smaller.",
+    "domain": "cardiac_ultrasound",
+    "id": 310
+  },
+  {
+    "chapter": 15,
+    "front": "How should atrial fibrillation be imaged?",
+    "back": "Record a longer clip, compare several cycles, and avoid postpause or very short beats.",
+    "domain": "cardiac_ultrasound",
+    "id": 311
+  },
+  {
+    "chapter": 15,
+    "front": "How should cardiac arrest scanning be done?",
+    "back": "Preselect the window, acquire during the planned rhythm check, and never prolong the pause.",
+    "domain": "cardiac_ultrasound",
+    "id": 312
+  },
+  {
+    "chapter": 15,
+    "front": "What should you do with discordant views?",
+    "back": "Do not average them. Reacquire, reconcile, and escalate if the disagreement persists.",
+    "domain": "cardiac_ultrasound",
+    "id": 313
+  },
+  {
+    "chapter": 15,
+    "front": "When should a focused study be escalated?",
+    "back": "For discordant views, unexplained instability, valvular or quantitative needs, congenital anatomy, or exceeded scope.",
+    "domain": "cardiac_ultrasound",
+    "id": 314
+  },
+  {
+    "chapter": 15,
+    "front": "What does a bounded adequacy statement include?",
+    "back": "Each view as adequate, limited, or not obtained with the reason, plus the question answered and what remains unanswered.",
+    "domain": "cardiac_ultrasound",
+    "id": 315
+  },
+  {
+    "chapter": 16,
+    "front": "What question should basic POCUS answer about the LV?",
+    "back": "Whether global systolic function is clearly reduced, broadly preserved, or hyperdynamic, not a precise EF.",
+    "domain": "cardiac_ultrasound",
+    "id": 316
+  },
+  {
+    "chapter": 16,
+    "front": "What is the first step of the global LV sequence?",
+    "back": "Judge LV size at end diastole: small, broadly normal, or enlarged.",
+    "domain": "cardiac_ultrasound",
+    "id": 317
+  },
+  {
+    "chapter": 16,
+    "front": "Which two wall findings define normal contraction?",
+    "back": "Inward endocardial excursion and myocardial thickening.",
+    "domain": "cardiac_ultrasound",
+    "id": 318
+  },
+  {
+    "chapter": 16,
+    "front": "Why does whole-heart translation mislead?",
+    "back": "It creates movement without contraction, so track the border relative to the wall and cavity center.",
+    "domain": "cardiac_ultrasound",
+    "id": 319
+  },
+  {
+    "chapter": 16,
+    "front": "What does a hyperdynamic LV show?",
+    "back": "Vigorous inward motion, marked cavity-area change, and a very small end-systolic cavity.",
+    "domain": "cardiac_ultrasound",
+    "id": 320
+  },
+  {
+    "chapter": 16,
+    "front": "Does a hyperdynamic LV prove hypovolemia?",
+    "back": "No. It also occurs with low afterload, tachycardia, and high-output states, and does not guarantee adequate stroke volume.",
+    "domain": "cardiac_ultrasound",
+    "id": 321
+  },
+  {
+    "chapter": 16,
+    "front": "What does a broadly preserved pattern still allow?",
+    "back": "Diastolic dysfunction, valvular disease, regional ischemia, right-heart disease, and low forward flow.",
+    "domain": "cardiac_ultrasound",
+    "id": 322
+  },
+  {
+    "chapter": 16,
+    "front": "What defines a reduced global pattern?",
+    "back": "Limited excursion and thickening, modest cavity change, and a large residual end-systolic cavity across views.",
+    "domain": "cardiac_ultrasound",
+    "id": 323
+  },
+  {
+    "chapter": 16,
+    "front": "What should you suspect first when two views disagree?",
+    "back": "An acquisition problem: axis, foreshortening, short-axis level, borders, rhythm, or beat selection.",
+    "domain": "cardiac_ultrasound",
+    "id": 324
+  },
+  {
+    "chapter": 16,
+    "front": "How does foreshortening change the LV appearance?",
+    "back": "The LV looks shorter, rounder, and more vigorous, which can overstate function.",
+    "domain": "cardiac_ultrasound",
+    "id": 325
+  },
+  {
+    "chapter": 16,
+    "front": "Why use more than one view?",
+    "back": "An orthogonal adequate view tests whether the first impression survives a change in insonation angle.",
+    "domain": "cardiac_ultrasound",
+    "id": 326
+  },
+  {
+    "chapter": 16,
+    "front": "How should you choose beats in atrial fibrillation?",
+    "back": "Compare beats with similar preceding intervals and avoid post-ectopic beats as the sole example.",
+    "domain": "cardiac_ultrasound",
+    "id": 327
+  },
+  {
+    "chapter": 16,
+    "front": "What should you report when rhythm variability prevents a stable category?",
+    "back": "Indeterminate under the recorded rhythm, with repeat assessment after rate or rhythm control.",
+    "domain": "cardiac_ultrasound",
+    "id": 328
+  },
+  {
+    "chapter": 16,
+    "front": "What does EF measure?",
+    "back": "The fraction of end-diastolic volume ejected, which is not absolute stroke volume or perfusion.",
+    "domain": "cardiac_ultrasound",
+    "id": 329
+  },
+  {
+    "chapter": 16,
+    "front": "What is the equation for EF?",
+    "back": "EF = (EDV - ESV) / EDV, a three-dimensional volume fraction.",
+    "domain": "cardiac_ultrasound",
+    "id": 330
+  },
+  {
+    "chapter": 16,
+    "front": "What is the equation for FS?",
+    "back": "FS = (LVIDd - LVIDs) / LVIDd, a linear change that depends on alignment and geometry.",
+    "domain": "cardiac_ultrasound",
+    "id": 331
+  },
+  {
+    "chapter": 16,
+    "front": "When is FS unreliable?",
+    "back": "With regional wall abnormality, abnormal septal motion, distorted geometry, conduction delay, or poor alignment.",
+    "domain": "cardiac_ultrasound",
+    "id": 332
+  },
+  {
+    "chapter": 16,
+    "front": "What does a numeric EF generally require?",
+    "back": "Defined borders, nonforeshortened apical planes, end-diastolic and end-systolic tracing, and a validated method.",
+    "domain": "cardiac_ultrasound",
+    "id": 333
+  },
+  {
+    "chapter": 16,
+    "front": "How does increased afterload alter the LV appearance?",
+    "back": "It can reduce emptying and look worse without any change in intrinsic contractility.",
+    "domain": "cardiac_ultrasound",
+    "id": 334
+  },
+  {
+    "chapter": 16,
+    "front": "Why can pacing or bundle-branch delay mislead?",
+    "back": "It causes asynchronous septal and wall motion that does not equal uniform loss of contractility.",
+    "domain": "cardiac_ultrasound",
+    "id": 335
+  },
+  {
+    "chapter": 16,
+    "front": "What belongs in a bounded LV record?",
+    "back": "Observation, acquisition quality, and decision boundary, with rhythm and loading context noted.",
+    "domain": "cardiac_ultrasound",
+    "id": 336
+  },
+  {
+    "chapter": 17,
+    "front": "What is the fixed order for RV assessment?",
+    "back": "Plane, structure, function, septum, then integration with ventilation, loading, and history.",
+    "domain": "cardiac_ultrasound",
+    "id": 337
+  },
+  {
+    "chapter": 17,
+    "front": "Why label an RV-focused apical view?",
+    "back": "Medial angling enlarges the RV and shrinks the LV, so it should not be compared with a standard LV view.",
+    "domain": "cardiac_ultrasound",
+    "id": 338
+  },
+  {
+    "chapter": 17,
+    "front": "What does TAPSE measure?",
+    "back": "Longitudinal excursion of the lateral tricuspid annulus. Adult normal reference is greater than 1.7 cm.",
+    "domain": "cardiac_ultrasound",
+    "id": 339
+  },
+  {
+    "chapter": 17,
+    "front": "What is the normal reference for fractional area change?",
+    "back": "Greater than 35%, from (RVEDA minus RVESA) divided by RVEDA, times 100.",
+    "domain": "cardiac_ultrasound",
+    "id": 340
+  },
+  {
+    "chapter": 17,
+    "front": "What is the normal reference for tissue-Doppler S'?",
+    "back": "Greater than 9.5 cm/s, measured as peak systolic velocity at the lateral tricuspid annulus.",
+    "domain": "cardiac_ultrasound",
+    "id": 341
+  },
+  {
+    "chapter": 17,
+    "front": "Which view shows septal shape and timing?",
+    "back": "A true midventricular short axis with papillary muscles visible and a roughly circular LV.",
+    "domain": "cardiac_ultrasound",
+    "id": 342
+  },
+  {
+    "chapter": 17,
+    "front": "What does predominantly diastolic septal flattening favor?",
+    "back": "RV volume stress. Timing is a probability clue, not a diagnosis.",
+    "domain": "cardiac_ultrasound",
+    "id": 343
+  },
+  {
+    "chapter": 17,
+    "front": "What does flattening through systole and diastole support?",
+    "back": "Combined pressure and volume stress.",
+    "domain": "cardiac_ultrasound",
+    "id": 344
+  },
+  {
+    "chapter": 17,
+    "front": "Does a D-shaped LV identify the cause of RV stress?",
+    "back": "No. It shows altered transseptal loading, and many causes overlap.",
+    "domain": "cardiac_ultrasound",
+    "id": 345
+  },
+  {
+    "chapter": 17,
+    "front": "Why is RV to LV ratio greater than one not specific for pulmonary embolism?",
+    "back": "It also occurs with chronic pulmonary hypertension, lung disease, infarction, congenital disease, volume loading, and off-axis views.",
+    "domain": "cardiac_ultrasound",
+    "id": 346
+  },
+  {
+    "chapter": 17,
+    "front": "What should you do when TAPSE is normal but free-wall motion is poor?",
+    "back": "Do not clear the RV. Report the components separately and consider comprehensive assessment.",
+    "domain": "cardiac_ultrasound",
+    "id": 347
+  },
+  {
+    "chapter": 17,
+    "front": "Why can the RV look relatively large in an underfilled patient?",
+    "back": "A small LV shrinks the denominator, so verify each chamber independently before using the ratio.",
+    "domain": "cardiac_ultrasound",
+    "id": 348
+  },
+  {
+    "chapter": 17,
+    "front": "How can severe tricuspid regurgitation mislead TAPSE?",
+    "back": "It can preserve or exaggerate annular excursion despite poor forward flow.",
+    "domain": "cardiac_ultrasound",
+    "id": 349
+  },
+  {
+    "chapter": 17,
+    "front": "Why is TAPSE unreliable after cardiac surgery?",
+    "back": "Open pericardium, pacing, and altered constraint can lower annular excursion without a matching fall in global RV function.",
+    "domain": "cardiac_ultrasound",
+    "id": 350
+  },
+  {
+    "chapter": 17,
+    "front": "How does positive-pressure ventilation affect the RV?",
+    "back": "It can raise RV afterload, reduce venous return, and alter septal interaction.",
+    "domain": "cardiac_ultrasound",
+    "id": 351
+  },
+  {
+    "chapter": 17,
+    "front": "What is the Image Quality Stop for RV views?",
+    "back": "Reacquire if the apex is foreshortened, free wall cut off, septum oblique, or short-axis level uncertain.",
+    "domain": "cardiac_ultrasound",
+    "id": 352
+  },
+  {
+    "chapter": 17,
+    "front": "Can a normal-sized RV exclude early acute stress?",
+    "back": "No. Acute stress can appear before dilation, and acute change can occur on chronic remodeling.",
+    "domain": "cardiac_ultrasound",
+    "id": 353
+  },
+  {
+    "chapter": 17,
+    "front": "What should be documented about an RV index?",
+    "back": "The method used and its limitations, and that right-heart stress was not treated as a stand-alone etiologic diagnosis.",
+    "domain": "cardiac_ultrasound",
+    "id": 354
+  },
+  {
+    "chapter": 17,
+    "front": "What does a plethoric IVC mean during pneumoperitoneum?",
+    "back": "It may reflect abdominal and intrathoracic pressure, not simple volume excess. Compare with the baseline.",
+    "domain": "cardiac_ultrasound",
+    "id": 355
+  },
+  {
+    "chapter": 17,
+    "front": "Why does FAC need an RV-focused apical view?",
+    "back": "It needs complete endocardial borders at end diastole and end systole, and it excludes the outflow tract.",
+    "domain": "cardiac_ultrasound",
+    "id": 356
+  },
+  {
+    "chapter": 17,
+    "front": "What is a defensible conclusion when indices disagree?",
+    "back": "RV function indeterminate with discordant longitudinal and visual signs, with escalation if management depends on it.",
+    "domain": "cardiac_ultrasound",
+    "id": 357
+  },
+  {
+    "chapter": 18,
+    "front": "What does the IVC reflect, rather than a direct volume reading?",
+    "back": "The interaction of venous return, right-atrial pressure, intrathoracic and abdominal pressure, compliance, effort, ventilator settings, and right-heart function.",
+    "domain": "cardiac_ultrasound",
+    "id": 358
+  },
+  {
+    "chapter": 18,
+    "front": "Name the four separate fluid questions to keep apart.",
+    "back": "Right-atrial pressure, forward-flow response to preload, tolerance of added fluid, and whether fluid would improve the clinical problem.",
+    "domain": "cardiac_ultrasound",
+    "id": 359
+  },
+  {
+    "chapter": 18,
+    "front": "Where is the IVC measured for a formal right-atrial-pressure estimate?",
+    "back": "At end expiration, 0.5 to 3.0 cm from the right-atrial ostium and distal to the hepatic-vein junction.",
+    "domain": "cardiac_ultrasound",
+    "id": 360
+  },
+  {
+    "chapter": 18,
+    "front": "How does the aorta differ from the IVC on a subcostal view?",
+    "back": "The aorta is thicker walled and pulsatile, lies deeper, and does not enter the right atrium.",
+    "domain": "cardiac_ultrasound",
+    "id": 361
+  },
+  {
+    "chapter": 18,
+    "front": "How does translation create a false IVC collapse?",
+    "back": "The vessel slides across a fixed M-mode cursor, so apparent diameter change reflects out-of-plane motion rather than true narrowing.",
+    "domain": "cardiac_ultrasound",
+    "id": 362
+  },
+  {
+    "chapter": 18,
+    "front": "Define fluid responsiveness.",
+    "back": "An increase in stroke volume or cardiac output after a preload challenge, measured with a validated flow endpoint.",
+    "domain": "cardiac_ultrasound",
+    "id": 363
+  },
+  {
+    "chapter": 18,
+    "front": "Why is blood pressure alone a poor responsiveness endpoint?",
+    "back": "Pressure can rise from vascular tone without any change in stroke volume.",
+    "domain": "cardiac_ultrasound",
+    "id": 364
+  },
+  {
+    "chapter": 18,
+    "front": "What does fluid tolerance mean?",
+    "back": "Whether added volume is likely to worsen pulmonary or systemic venous congestion.",
+    "domain": "cardiac_ultrasound",
+    "id": 365
+  },
+  {
+    "chapter": 18,
+    "front": "Why set a stop rule before giving fluid?",
+    "back": "So harm signals such as worsening oxygenation or new lung artifacts are not rationalized after they appear.",
+    "domain": "cardiac_ultrasound",
+    "id": 366
+  },
+  {
+    "chapter": 18,
+    "front": "What does positive-pressure inspiration usually do to the IVC?",
+    "back": "It raises intrathoracic pressure and may distend the IVC, with the effect shaped by tidal volume, PEEP, and compliance.",
+    "domain": "cardiac_ultrasound",
+    "id": 367
+  },
+  {
+    "chapter": 18,
+    "front": "Can IVC collapse reliably estimate right-atrial pressure during positive-pressure ventilation?",
+    "back": "No. Comprehensive guidance states that it cannot do so reliably.",
+    "domain": "cardiac_ultrasound",
+    "id": 368
+  },
+  {
+    "chapter": 18,
+    "front": "Why can a forceful spontaneous breath mislead?",
+    "back": "Deep effort can narrow the IVC markedly without proving fluid need.",
+    "domain": "cardiac_ultrasound",
+    "id": 369
+  },
+  {
+    "chapter": 18,
+    "front": "Which conditions can enlarge the IVC through high right-sided pressure?",
+    "back": "RV failure, pulmonary hypertension, severe tricuspid regurgitation, and pericardial constraint.",
+    "domain": "cardiac_ultrasound",
+    "id": 370
+  },
+  {
+    "chapter": 18,
+    "front": "What is the collapsibility formula for spontaneous breathing?",
+    "back": "(IVCmax minus IVCmin) divided by IVCmax, times 100.",
+    "domain": "cardiac_ultrasound",
+    "id": 371
+  },
+  {
+    "chapter": 18,
+    "front": "What is the distensibility formula for controlled positive-pressure breathing?",
+    "back": "(IVCmax minus IVCmin) divided by IVCmin, times 100.",
+    "domain": "cardiac_ultrasound",
+    "id": 372
+  },
+  {
+    "chapter": 18,
+    "front": "What did the 2025 shock meta-analysis pool?",
+    "back": "29 studies and 1,833 patients, with sensitivity 0.82, specificity 0.82, and AUC 0.89 for fluid responsiveness.",
+    "domain": "cardiac_ultrasound",
+    "id": 373
+  },
+  {
+    "chapter": 18,
+    "front": "How heterogeneous were the pooled IVC results?",
+    "back": "I squared was 83.04% for sensitivity and 78.78% for specificity.",
+    "domain": "cardiac_ultrasound",
+    "id": 374
+  },
+  {
+    "chapter": 18,
+    "front": "Why is a hepatic vein a mimic of the IVC?",
+    "back": "It is tubular and anechoic near the expected IVC site and also varies with pressure when followed away from the atrium.",
+    "domain": "cardiac_ultrasound",
+    "id": 375
+  },
+  {
+    "chapter": 18,
+    "front": "What should you do if M-mode assumptions fail?",
+    "back": "Use two-dimensional cine or report the qualitative observation and omit the index.",
+    "domain": "cardiac_ultrasound",
+    "id": 376
+  },
+  {
+    "chapter": 18,
+    "front": "Why not compare IVC percentages after a mode or PEEP change?",
+    "back": "The respiratory pressure environment changed, so the finding is not a pure volume trend.",
+    "domain": "cardiac_ultrasound",
+    "id": 377
+  },
+  {
+    "chapter": 18,
+    "front": "What does a large, fixed IVC after bleeding teach?",
+    "back": "The IVC is not a blood-volume gauge, because positive pressure or high right-sided pressure can keep it large as effective volume falls.",
+    "domain": "cardiac_ultrasound",
+    "id": 378
+  },
+  {
+    "chapter": 19,
+    "front": "Effusion versus tamponade: what is the difference?",
+    "back": "An effusion is an anatomic finding. Tamponade is a hemodynamic syndrome in which pericardial pressure impairs filling and output.",
+    "domain": "cardiac_ultrasound",
+    "id": 379
+  },
+  {
+    "chapter": 19,
+    "front": "What three questions should focused ultrasound answer for pericardial fluid?",
+    "back": "Is the collection in the pericardial space? Does it affect chamber filling? Does the clinical picture support obstructive physiology needing escalation?",
+    "domain": "cardiac_ultrasound",
+    "id": 380
+  },
+  {
+    "chapter": 19,
+    "front": "Which landmark separates pericardial from pleural fluid in the parasternal long axis?",
+    "back": "The descending thoracic aorta. Pericardial fluid lies anterior to it, and pleural fluid extends posterior to it.",
+    "domain": "cardiac_ultrasound",
+    "id": 381
+  },
+  {
+    "chapter": 19,
+    "front": "What if the descending aorta is not in the image?",
+    "back": "Do not make the call. Report an indeterminate space and obtain another window.",
+    "domain": "cardiac_ultrasound",
+    "id": 382
+  },
+  {
+    "chapter": 19,
+    "front": "How does epicardial fat usually look?",
+    "back": "Anterior, granular or speckled, and it moves with the heart. Low gain can make it look dark.",
+    "domain": "cardiac_ultrasound",
+    "id": 383
+  },
+  {
+    "chapter": 19,
+    "front": "Name common mimics of pericardial effusion.",
+    "back": "Pleural fluid, ascites, epicardial fat, coronary sinus, descending aorta, cysts, stomach, rib shadow, and near-field dropout.",
+    "domain": "cardiac_ultrasound",
+    "id": 384
+  },
+  {
+    "chapter": 19,
+    "front": "What is the first safety gate before discussing tamponade?",
+    "back": "Localization. Hemodynamic interpretation cannot be trusted until the compartment is established.",
+    "domain": "cardiac_ultrasound",
+    "id": 385
+  },
+  {
+    "chapter": 19,
+    "front": "When does right-atrial inversion typically occur?",
+    "back": "Late diastole into early ventricular systole, when right-atrial pressure is lowest. Longer collapse is more concerning than a brief indentation.",
+    "domain": "cardiac_ultrasound",
+    "id": 386
+  },
+  {
+    "chapter": 19,
+    "front": "When does RV free-wall collapse occur?",
+    "back": "In early diastole, after the tricuspid valve opens, when RV pressure is lowest.",
+    "domain": "cardiac_ultrasound",
+    "id": 387
+  },
+  {
+    "chapter": 19,
+    "front": "Why can a single still frame not establish collapse?",
+    "back": "Collapse depends on phase and duration, so it must be timed over several beats using an ECG or valve motion.",
+    "domain": "cardiac_ultrasound",
+    "id": 388
+  },
+  {
+    "chapter": 19,
+    "front": "Reported sensitivity and specificity of right-atrial collapse?",
+    "back": "Sensitivity 50% to 100% and specificity 33% to 100%, so it cannot be used as a single sign.",
+    "domain": "cardiac_ultrasound",
+    "id": 389
+  },
+  {
+    "chapter": 19,
+    "front": "Reported sensitivity and specificity of RV diastolic collapse?",
+    "back": "Sensitivity 48% to 100% and specificity 72% to 100%, so it cannot be used as a single sign.",
+    "domain": "cardiac_ultrasound",
+    "id": 390
+  },
+  {
+    "chapter": 19,
+    "front": "What is the value of IVC plethora in suspected tamponade?",
+    "back": "Sensitive for raised right-sided pressure but nonspecific, since RV failure, tricuspid regurgitation, and ventilation also cause it.",
+    "domain": "cardiac_ultrasound",
+    "id": 391
+  },
+  {
+    "chapter": 19,
+    "front": "Does a large effusion always mean tamponade?",
+    "back": "No. Effect depends on accumulation rate, compliance, pressures, volume status, and distribution, not on size alone.",
+    "domain": "cardiac_ultrasound",
+    "id": 392
+  },
+  {
+    "chapter": 19,
+    "front": "Why might RV collapse be absent despite tamponade?",
+    "back": "High right-sided pressure, pulmonary hypertension, positive-pressure ventilation, or a loculated collection can prevent the classic sign.",
+    "domain": "cardiac_ultrasound",
+    "id": 393
+  },
+  {
+    "chapter": 19,
+    "front": "What can happen with a posterior loculated postoperative collection?",
+    "back": "It can compress the left atrium and cause low output without classic right-sided collapse.",
+    "domain": "cardiac_ultrasound",
+    "id": 394
+  },
+  {
+    "chapter": 19,
+    "front": "How can tamponade occur with a modest collection?",
+    "back": "In low-pressure states such as hypovolemia, a small collection can deform thin-walled chambers without a plethoric IVC.",
+    "domain": "cardiac_ultrasound",
+    "id": 395
+  },
+  {
+    "chapter": 19,
+    "front": "Why not apply spontaneous-breathing rules to a ventilated patient?",
+    "back": "Controlled ventilation reverses the pressure relationships and changes the expected direction of respiratory effects.",
+    "domain": "cardiac_ultrasound",
+    "id": 396
+  },
+  {
+    "chapter": 19,
+    "front": "Can POCUS choose the drainage site?",
+    "back": "No. Recognition and procedural planning are different examinations, so a needle path cannot be inferred from a diagnostic clip.",
+    "domain": "cardiac_ultrasound",
+    "id": 397
+  },
+  {
+    "chapter": 19,
+    "front": "What should you do after a negative first window with a concerning timeline?",
+    "back": "Change windows, repeat, and escalate urgently, because early blood may be small or loculated.",
+    "domain": "cardiac_ultrasound",
+    "id": 398
+  },
+  {
+    "chapter": 19,
+    "front": "What should a handoff statement include?",
+    "back": "Time, position, rhythm, ventilation, support, mapped distribution, timed chamber motion, and views not obtained, ideally with the decisive cine.",
+    "domain": "cardiac_ultrasound",
+    "id": 399
+  },
+  {
+    "chapter": 20,
+    "front": "What is shock?",
+    "back": "Inadequate effective tissue perfusion, not simply a low blood pressure.",
+    "domain": "cardiac_ultrasound",
+    "id": 400
+  },
+  {
+    "chapter": 20,
+    "front": "When does POCUS belong in resuscitation?",
+    "back": "Inside it, not before it. Airway, hemorrhage control, drugs, and defibrillation continue while images are acquired.",
+    "domain": "cardiac_ultrasound",
+    "id": 401
+  },
+  {
+    "chapter": 20,
+    "front": "What should be stated before placing the probe in shock?",
+    "back": "The first decision or focused question the scan must answer.",
+    "domain": "cardiac_ultrasound",
+    "id": 402
+  },
+  {
+    "chapter": 20,
+    "front": "Which windows first for sudden hypoxemia with high airway pressure?",
+    "back": "Pleural sliding and the heart, while checking circuit, tube depth, and bilateral inflation.",
+    "domain": "cardiac_ultrasound",
+    "id": 403
+  },
+  {
+    "chapter": 20,
+    "front": "Why use more than one cardiac view?",
+    "back": "A foreshortened apical view can distort both ventricles, and one parasternal slice can miss a regional pericardial collection.",
+    "domain": "cardiac_ultrasound",
+    "id": 404
+  },
+  {
+    "chapter": 20,
+    "front": "Small vigorous LV with clear lungs supports what?",
+    "back": "Low effective preload or vasodilation, though tachycardia and chronic small cavities can mimic it.",
+    "domain": "cardiac_ultrasound",
+    "id": 405
+  },
+  {
+    "chapter": 20,
+    "front": "Reduced LV motion with B-lines supports what?",
+    "back": "LV-predominant pump failure with congestion, though permeability injury or chronic disease can mimic it.",
+    "domain": "cardiac_ultrasound",
+    "id": 406
+  },
+  {
+    "chapter": 20,
+    "front": "What does RV stress with clear anterior lungs raise concern for?",
+    "back": "Acute pulmonary vascular obstruction, but it does not diagnose pulmonary embolism.",
+    "domain": "cardiac_ultrasound",
+    "id": 407
+  },
+  {
+    "chapter": 20,
+    "front": "Does absent RV collapse exclude tamponade?",
+    "back": "No. High right-sided pressure, as in pulmonary hypertension or RV failure, can prevent classic collapse.",
+    "domain": "cardiac_ultrasound",
+    "id": 408
+  },
+  {
+    "chapter": 20,
+    "front": "Why can postoperative tamponade be missed?",
+    "back": "The collection may be loculated or posterior and absent from the easiest window.",
+    "domain": "cardiac_ultrasound",
+    "id": 409
+  },
+  {
+    "chapter": 20,
+    "front": "Does a normal focused scan exclude shock?",
+    "back": "No. It does not exclude vasoplegia, early hemorrhage, ischemia, valve catastrophe, or disease outside the insonated region.",
+    "domain": "cardiac_ultrasound",
+    "id": 410
+  },
+  {
+    "chapter": 20,
+    "front": "What are the three levels of language in POCUS reporting?",
+    "back": "Pattern, mechanism, and etiology. Report the highest level the evidence supports.",
+    "domain": "cardiac_ultrasound",
+    "id": 411
+  },
+  {
+    "chapter": 20,
+    "front": "How do fluid responsiveness and fluid tolerance differ?",
+    "back": "Responsiveness asks if forward flow rises after a preload change. Tolerance asks if more volume will worsen congestion.",
+    "domain": "cardiac_ultrasound",
+    "id": 412
+  },
+  {
+    "chapter": 20,
+    "front": "What endpoint tests a preload maneuver?",
+    "back": "Stroke volume or a validated surrogate such as VTI, not pressure alone.",
+    "domain": "cardiac_ultrasound",
+    "id": 413
+  },
+  {
+    "chapter": 20,
+    "front": "What does a rising pressure after vasopressor not prove?",
+    "back": "That perfusion or stroke volume was restored. Reassess mentation, skin, urine output, and flow.",
+    "domain": "cardiac_ultrasound",
+    "id": 414
+  },
+  {
+    "chapter": 20,
+    "front": "How does positive-pressure ventilation affect shock physiology?",
+    "back": "It can reduce venous return, raise RV afterload, alter septal geometry, and change IVC behavior.",
+    "domain": "cardiac_ultrasound",
+    "id": 415
+  },
+  {
+    "chapter": 20,
+    "front": "Why record rhythm with each clip?",
+    "back": "Rhythm changes filling and apparent function, and a post-ectopic beat should not be used for interpretation.",
+    "domain": "cardiac_ultrasound",
+    "id": 416
+  },
+  {
+    "chapter": 20,
+    "front": "What should a serial POCUS note state?",
+    "back": "Observed change with the conditions, such as VTI rose after passive leg raise, rather than an inferred mechanism.",
+    "domain": "cardiac_ultrasound",
+    "id": 417
+  },
+  {
+    "chapter": 20,
+    "front": "Fluid improves LV filling but B-lines multiply. What does this mean?",
+    "back": "The tolerance margin has narrowed. Reassess lungs, RV, and congestion before more fluid.",
+    "domain": "cardiac_ultrasound",
+    "id": 418
+  },
+  {
+    "chapter": 20,
+    "front": "How is a nondiagnostic scan handled?",
+    "back": "As a result, not normality. Continue resuscitation, document missing territories, and escalate.",
+    "domain": "cardiac_ultrasound",
+    "id": 419
+  },
+  {
+    "chapter": 20,
+    "front": "When should shock be escalated?",
+    "back": "When it persists, patterns conflict, images are inadequate, or the lesion lies beyond basic POCUS.",
+    "domain": "cardiac_ultrasound",
+    "id": 420
+  },
+  {
+    "chapter": 21,
+    "front": "What does airway ultrasound image well?",
+    "back": "Soft tissue, cartilage, bone surfaces, and the air-mucosa interface around an air-filled lumen.",
+    "domain": "airway_ultrasound",
+    "id": 421
+  },
+  {
+    "chapter": 21,
+    "front": "Why can ultrasound not show the airway lumen?",
+    "back": "Air reflects most of the beam, so structures behind the air column are not directly displayed.",
+    "domain": "airway_ultrasound",
+    "id": 422
+  },
+  {
+    "chapter": 21,
+    "front": "Which probe suits the cricothyroid membrane and tracheal rings?",
+    "back": "A high-frequency linear probe, about 5 to 15 MHz, at shallow depth.",
+    "domain": "airway_ultrasound",
+    "id": 423
+  },
+  {
+    "chapter": 21,
+    "front": "Which probe suits the tongue base?",
+    "back": "A curvilinear probe, about 3 to 10 MHz, for deeper penetration and a wider footprint.",
+    "domain": "airway_ultrasound",
+    "id": 424
+  },
+  {
+    "chapter": 21,
+    "front": "Are probe frequency ranges fixed rules?",
+    "back": "No. They are starting choices; use the highest frequency that reaches the target with an adequate field.",
+    "domain": "airway_ultrasound",
+    "id": 425
+  },
+  {
+    "chapter": 21,
+    "front": "What does the hyoid look like?",
+    "back": "A bright superficial curved interface with clean posterior acoustic shadow.",
+    "domain": "airway_ultrasound",
+    "id": 426
+  },
+  {
+    "chapter": 21,
+    "front": "Does posterior shadow prove a structure is the hyoid?",
+    "back": "No. Shadow shows a high-impedance interface; the mandible and calcified cartilage also shadow, so sweep the sequence.",
+    "domain": "airway_ultrasound",
+    "id": 427
+  },
+  {
+    "chapter": 21,
+    "front": "How does the epiglottis typically appear?",
+    "back": "A curved hypoechoic structure anterior to a bright air-mucosa interface, with pre-epiglottic tissue superficial to it.",
+    "domain": "airway_ultrasound",
+    "id": 428
+  },
+  {
+    "chapter": 21,
+    "front": "What does the cricothyroid membrane span?",
+    "back": "The interval between the inferior thyroid cartilage and the cricoid.",
+    "domain": "airway_ultrasound",
+    "id": 429
+  },
+  {
+    "chapter": 21,
+    "front": "Which plane confirms cranial to caudal sequence?",
+    "back": "The longitudinal (sagittal) plane; transverse imaging confirms midline and lateral relationships.",
+    "domain": "airway_ultrasound",
+    "id": 430
+  },
+  {
+    "chapter": 21,
+    "front": "What is the string of pearls?",
+    "back": "Repeating tracheal cartilage and ligament intervals seen in long axis.",
+    "domain": "airway_ultrasound",
+    "id": 431
+  },
+  {
+    "chapter": 21,
+    "front": "Where is the esophagus usually found at the suprasternal notch?",
+    "back": "Posterolateral to the trachea, often on the left, but position varies and it may be collapsed.",
+    "domain": "airway_ultrasound",
+    "id": 432
+  },
+  {
+    "chapter": 21,
+    "front": "How does cartilage change with age?",
+    "back": "Young cartilage may be hypoechoic and transmit sound; calcified cartilage becomes bright and shadowing.",
+    "domain": "airway_ultrasound",
+    "id": 433
+  },
+  {
+    "chapter": 21,
+    "front": "When must a skin mark be rechecked?",
+    "back": "After any neck repositioning, skin preparation, or other transition, in the final position.",
+    "domain": "airway_ultrasound",
+    "id": 434
+  },
+  {
+    "chapter": 21,
+    "front": "What makes a vocal-fold motion claim valid?",
+    "back": "A cine clip with the maneuver stated and a fixed landmark, not a still frame.",
+    "domain": "airway_ultrasound",
+    "id": 435
+  },
+  {
+    "chapter": 21,
+    "front": "What should you do if the tracheal midline looks shifted?",
+    "back": "Recenter the probe perpendicular to the skin and reassess in the intended position before calling deviation.",
+    "domain": "airway_ultrasound",
+    "id": 436
+  },
+  {
+    "chapter": 21,
+    "front": "Can a visible external framework exclude intraluminal obstruction?",
+    "back": "No. External mapping does not establish airway caliber, subglottic extent, or vocal-fold function.",
+    "domain": "airway_ultrasound",
+    "id": 437
+  },
+  {
+    "chapter": 21,
+    "front": "Can a single soft-tissue depth predict difficult laryngoscopy?",
+    "back": "Only combined with the standard airway assessment; no universal cutoff exists.",
+    "domain": "airway_ultrasound",
+    "id": 438
+  },
+  {
+    "chapter": 21,
+    "front": "What should you do when the landmark chain cannot be reproduced?",
+    "back": "Label the map indeterminate and escalate preparation.",
+    "domain": "airway_ultrasound",
+    "id": 439
+  },
+  {
+    "chapter": 21,
+    "front": "What takes priority over completing the ultrasound map?",
+    "back": "Oxygenation and airway access; scanning must never delay rescue or front-of-neck access.",
+    "domain": "airway_ultrasound",
+    "id": 440
+  },
+  {
+    "chapter": 22,
+    "front": "What is the cricothyroid membrane?",
+    "back": "The soft-tissue interval between the thyroid cartilage above and the cricoid cartilage below.",
+    "domain": "airway_ultrasound",
+    "id": 441
+  },
+  {
+    "chapter": 22,
+    "front": "What question does pre-induction CTM scanning answer?",
+    "back": "Where the membrane lies in the neck position that would be used for emergency access.",
+    "domain": "airway_ultrasound",
+    "id": 442
+  },
+  {
+    "chapter": 22,
+    "front": "Which patients benefit from pre-induction localization?",
+    "back": "Those with anticipated difficult airway, uncertain landmarks, distorted anatomy, or high consequences of failed localization.",
+    "domain": "airway_ultrasound",
+    "id": 443
+  },
+  {
+    "chapter": 22,
+    "front": "Which probe is the usual first choice?",
+    "back": "A high-frequency linear transducer, with a lower-frequency or smaller probe for a deep or short neck.",
+    "domain": "airway_ultrasound",
+    "id": 444
+  },
+  {
+    "chapter": 22,
+    "front": "What is the six-step sequence for CTM marking?",
+    "back": "Position, transverse scan, longitudinal confirmation, center and mark, communicate, and rescan if position changes.",
+    "domain": "airway_ultrasound",
+    "id": 445
+  },
+  {
+    "chapter": 22,
+    "front": "What does the transverse plane establish?",
+    "back": "The midline and lateral relationships, centered on the tracheal air-mucosa interface.",
+    "domain": "airway_ultrasound",
+    "id": 446
+  },
+  {
+    "chapter": 22,
+    "front": "What does the longitudinal plane establish?",
+    "back": "The cranio-caudal level, by tracing tracheal rings up to the cricoid and then the membrane.",
+    "domain": "airway_ultrasound",
+    "id": 447
+  },
+  {
+    "chapter": 22,
+    "front": "How does the cricoid look in transverse section?",
+    "back": "A more complete, broader, and more rounded ring than the shield-like thyroid cartilage.",
+    "domain": "airway_ultrasound",
+    "id": 448
+  },
+  {
+    "chapter": 22,
+    "front": "What are the three independent errors in marking?",
+    "back": "Wrong level, off center, or a neck position that differs from the planned access position.",
+    "domain": "airway_ultrasound",
+    "id": 449
+  },
+  {
+    "chapter": 22,
+    "front": "What should you do if the planes disagree?",
+    "back": "Recenter, reduce pressure, change angle, and sweep; do not average the points.",
+    "domain": "airway_ultrasound",
+    "id": 450
+  },
+  {
+    "chapter": 22,
+    "front": "What if palpation and ultrasound disagree?",
+    "back": "Report it, have a second trained operator reproduce the target, and label it uncertain if it persists.",
+    "domain": "airway_ultrasound",
+    "id": 451
+  },
+  {
+    "chapter": 22,
+    "front": "When does a skin mark lose validity?",
+    "back": "After head, neck, table, or position changes, or after tissue shifts, skin preparation, or swelling.",
+    "domain": "airway_ultrasound",
+    "id": 452
+  },
+  {
+    "chapter": 22,
+    "front": "What should be recorded with the mark?",
+    "back": "Neck position, confidence, who scanned, whether both planes agreed, and the limits of the study.",
+    "domain": "airway_ultrasound",
+    "id": 453
+  },
+  {
+    "chapter": 22,
+    "front": "How should depth be measured?",
+    "back": "Only in a confirmed midline plane in the final position, without compression; omit it if unreliable.",
+    "domain": "airway_ultrasound",
+    "id": 454
+  },
+  {
+    "chapter": 22,
+    "front": "What does calcified cartilage do to the image?",
+    "back": "It becomes bright and shadowing and hides the borders; change angle and sweep from adjacent levels.",
+    "domain": "airway_ultrasound",
+    "id": 455
+  },
+  {
+    "chapter": 22,
+    "front": "Why must a shadow not be marked as the membrane?",
+    "back": "A shadow is an artifact; the target needs both cartilage borders connected to the landmark chain.",
+    "domain": "airway_ultrasound",
+    "id": 456
+  },
+  {
+    "chapter": 22,
+    "front": "What does subcutaneous gas do to the scan?",
+    "back": "It produces bright reverberation that can hide the framework; escalate and document the obscured levels.",
+    "domain": "airway_ultrasound",
+    "id": 457
+  },
+  {
+    "chapter": 22,
+    "front": "What is the pooled odds ratio for CTM identification?",
+    "back": "3.61 (95% CI 2.20 to 5.92) favoring ultrasound over palpation, with moderate certainty.",
+    "domain": "airway_ultrasound",
+    "id": 458
+  },
+  {
+    "chapter": 22,
+    "front": "What was the pooled visualization time difference?",
+    "back": "-7.8 seconds (95% CI -26.56 to 11.6); the interval spans zero, so no reliable speed advantage.",
+    "domain": "airway_ultrasound",
+    "id": 459
+  },
+  {
+    "chapter": 22,
+    "front": "Should ultrasound delay emergency front-of-neck access?",
+    "back": "No. Once emergency front-of-neck access is required, follow the trained rescue pathway without delaying oxygenation.",
+    "domain": "airway_ultrasound",
+    "id": 460
+  },
+  {
+    "chapter": 23,
+    "front": "What are the three separate tube-confirmation questions?",
+    "back": "Is the tube tracheal rather than esophageal, are both lungs inflated, and is the tip at an appropriate depth. Each needs its own evidence.",
+    "domain": "airway_ultrasound",
+    "id": 461
+  },
+  {
+    "chapter": 23,
+    "front": "What is the role of ultrasound in tube confirmation?",
+    "back": "It is an adjunct that adds rapid location and lung-inflation evidence. It does not replace sustained waveform capnography or direct visualization.",
+    "domain": "airway_ultrasound",
+    "id": 462
+  },
+  {
+    "chapter": 23,
+    "front": "Which probe and orientation are used for neck assessment?",
+    "back": "A high-frequency linear transducer held transversely at the suprasternal or lower anterior neck.",
+    "domain": "airway_ultrasound",
+    "id": 463
+  },
+  {
+    "chapter": 23,
+    "front": "What is the double tract sign?",
+    "back": "A second adjacent air-mucosa interface posterolateral to the trachea, raising concern for esophageal intubation.",
+    "domain": "airway_ultrasound",
+    "id": 464
+  },
+  {
+    "chapter": 23,
+    "front": "What can mimic a double tract on a static scan?",
+    "back": "A gastric tube, prior esophageal gas, calcification, distorted anatomy, or artifact.",
+    "domain": "airway_ultrasound",
+    "id": 465
+  },
+  {
+    "chapter": 23,
+    "front": "Why obtain a pre-intubation baseline neck image?",
+    "back": "It shows whether a second interface already exists and whether subcutaneous gas or anatomy limits the scan. Do not delay urgent care for it.",
+    "domain": "airway_ultrasound",
+    "id": 466
+  },
+  {
+    "chapter": 23,
+    "front": "When is real-time neck ultrasound planned?",
+    "back": "Before tube passage, with a transverse probe at the suprasternal trachea that does not obstruct laryngoscopy.",
+    "domain": "airway_ultrasound",
+    "id": 467
+  },
+  {
+    "chapter": 23,
+    "front": "Why is the dynamic sign easy to miss?",
+    "back": "It is transient, so a missed moment cannot be reconstructed afterward. Save the clip and continue the hierarchy.",
+    "domain": "airway_ultrasound",
+    "id": 468
+  },
+  {
+    "chapter": 23,
+    "front": "What does bilateral pleural sliding fail to show?",
+    "back": "It does not show the tube tip, exclude shallow placement, or exclude later displacement.",
+    "domain": "airway_ultrasound",
+    "id": 469
+  },
+  {
+    "chapter": 23,
+    "front": "Does a sustained capnogram prove correct depth?",
+    "back": "No. It supports tracheal ventilation but cannot exclude endobronchial placement or a tube that is too shallow.",
+    "domain": "airway_ultrasound",
+    "id": 470
+  },
+  {
+    "chapter": 23,
+    "front": "Does absent sliding on one side prove mainstem intubation?",
+    "back": "No. Pneumothorax, adhesion, apnea, low ventilation, selective blockade, and technical failure can also abolish sliding.",
+    "domain": "airway_ultrasound",
+    "id": 471
+  },
+  {
+    "chapter": 23,
+    "front": "How should an unidentified pleural line be reported?",
+    "back": "As unavailable, not abnormal. Absent sliding cannot be reported when the pleural line was not identified.",
+    "domain": "airway_ultrasound",
+    "id": 472
+  },
+  {
+    "chapter": 23,
+    "front": "What should you do when subcutaneous gas obscures the neck?",
+    "back": "Call the ultrasound component nondiagnostic and rely on direct visualization, capnography, and other methods.",
+    "domain": "airway_ultrasound",
+    "id": 473
+  },
+  {
+    "chapter": 23,
+    "front": "How should a tracheal pattern with absent sustained waveform be treated?",
+    "back": "As a dangerous discordance. Check circuit and patency and prepare to remove the tube if esophageal placement cannot be excluded.",
+    "domain": "airway_ultrasound",
+    "id": 474
+  },
+  {
+    "chapter": 23,
+    "front": "Why can capnography be weak in cardiac arrest?",
+    "back": "Pulmonary blood flow may be too low for a robust waveform despite tracheal placement. It should not be assumed as the explanation.",
+    "domain": "airway_ultrasound",
+    "id": 475
+  },
+  {
+    "chapter": 23,
+    "front": "When should confirmation be repeated?",
+    "back": "After transfer, head or neck movement, proning, surgical manipulation near the airway, pressure change, desaturation, or deterioration.",
+    "domain": "airway_ultrasound",
+    "id": 476
+  },
+  {
+    "chapter": 23,
+    "front": "What were the pooled POCUS sensitivity, specificity, and AUC for tube confirmation?",
+    "back": "Sensitivity 0.91, specificity 0.98, and AUC 0.96 across 30 adult emergency department and ICU studies.",
+    "domain": "airway_ultrasound",
+    "id": 477
+  },
+  {
+    "chapter": 23,
+    "front": "What were the mean confirmation times for POCUS and standard methods?",
+    "back": "19.62 seconds for POCUS and 22.46 seconds for standard methods, with timing heterogeneity above 99%.",
+    "domain": "airway_ultrasound",
+    "id": 478
+  },
+  {
+    "chapter": 23,
+    "front": "What should a handoff state about tube confirmation?",
+    "back": "Depth and fixation, the method showing tracheal location, evidence for bilateral inflation, any limited method, and the last reconfirmation.",
+    "domain": "airway_ultrasound",
+    "id": 479
+  },
+  {
+    "chapter": 23,
+    "front": "Which method is usually needed to confirm double-lumen tube position?",
+    "back": "Bronchoscopy within local practice. Ultrasound and capnography support tracheal entry but do not establish bronchial lumen position.",
+    "domain": "airway_ultrasound",
+    "id": 480
+  },
+  {
+    "chapter": 24,
+    "front": "What should come before the probe in a crisis?",
+    "back": "Resuscitation and naming the failing function. Ultrasound runs in parallel and never gates emergency treatment.",
+    "domain": "airway_ultrasound",
+    "id": 481
+  },
+  {
+    "chapter": 24,
+    "front": "What is the four-domain rescue scan?",
+    "back": "A mental map of airway, lung, cardiac, and gastric windows. It is not a fixed whole-body protocol.",
+    "domain": "airway_ultrasound",
+    "id": 482
+  },
+  {
+    "chapter": 24,
+    "front": "When does airway confirmation outrank a cardiac survey?",
+    "back": "When tube location is uncertain. Treat suspected esophageal intubation immediately without finishing the scan first.",
+    "domain": "airway_ultrasound",
+    "id": 483
+  },
+  {
+    "chapter": 24,
+    "front": "Does absent lung sliding alone mean pneumothorax?",
+    "back": "No. Apnea, mainstem intubation, adhesions, pleurodesis, and low ventilation also abolish it. A lung point in context is highly informative.",
+    "domain": "airway_ultrasound",
+    "id": 484
+  },
+  {
+    "chapter": 24,
+    "front": "Which signs strongly support pneumothorax at the relevant site?",
+    "back": "Absent sliding, absent B-lines, and a lung point. Tension physiology should not wait for a complete sign set.",
+    "domain": "airway_ultrasound",
+    "id": 485
+  },
+  {
+    "chapter": 24,
+    "front": "What does RV enlargement with septal flattening and a small LV show?",
+    "back": "Right-heart stress, not its cause. It does not name pulmonary embolism.",
+    "domain": "airway_ultrasound",
+    "id": 486
+  },
+  {
+    "chapter": 24,
+    "front": "What can a small vigorous LV reflect?",
+    "back": "Reduced filling, vasodilation, tachycardia, or ventricular interaction. It does not independently prescribe fluid.",
+    "domain": "airway_ultrasound",
+    "id": 487
+  },
+  {
+    "chapter": 24,
+    "front": "When does pericardial fluid mean tamponade physiology?",
+    "back": "With phase-appropriate chamber collapse, venous pressure signs, and deteriorating perfusion. Size alone is not decisive.",
+    "domain": "airway_ultrasound",
+    "id": 488
+  },
+  {
+    "chapter": 24,
+    "front": "Why can an early lung scan after aspiration look normal?",
+    "back": "Findings are nonspecific and may not yet be visible. A normal early scan does not exclude injury.",
+    "domain": "airway_ultrasound",
+    "id": 489
+  },
+  {
+    "chapter": 24,
+    "front": "Can gastric ultrasound confirm that aspiration occurred?",
+    "back": "No. It may characterize content for planning when it can still change management.",
+    "domain": "airway_ultrasound",
+    "id": 490
+  },
+  {
+    "chapter": 24,
+    "front": "What defines the esophageal-intubation pattern?",
+    "back": "A double-tract neck pattern, absent sustained capnogram, and no bilateral inflation. Correct the airway immediately.",
+    "domain": "airway_ultrasound",
+    "id": 491
+  },
+  {
+    "chapter": 24,
+    "front": "What should be reported after a rescue scan view?",
+    "back": "The direct observation, the image adequacy, and the action or uncertainty it creates, acknowledged by the team.",
+    "domain": "airway_ultrasound",
+    "id": 492
+  },
+  {
+    "chapter": 24,
+    "front": "What does a nondiagnostic view contribute?",
+    "back": "No reassurance. State it clearly, document the missing territory, and change window, operator, or pathway.",
+    "domain": "airway_ultrasound",
+    "id": 493
+  },
+  {
+    "chapter": 24,
+    "front": "When should the scan stop?",
+    "back": "When it blocks access, interrupts compressions, delays defibrillation, or interferes with hemorrhage control.",
+    "domain": "airway_ultrasound",
+    "id": 494
+  },
+  {
+    "chapter": 24,
+    "front": "How should repeat scans be matched?",
+    "back": "Same view, method, position, ventilation, and support where feasible, with a timestamp, using baseline, action, first response, and trend.",
+    "domain": "airway_ultrasound",
+    "id": 495
+  },
+  {
+    "chapter": 24,
+    "front": "Why is improved blood pressure not a complete response?",
+    "back": "It may occur without better perfusion, or with worse oxygenation, congestion, or RV loading. Record benefit and harm together.",
+    "domain": "airway_ultrasound",
+    "id": 496
+  },
+  {
+    "chapter": 24,
+    "front": "What if the expected response does not occur?",
+    "back": "Reconsider the mechanism, look for a second process, and escalate instead of repeating the same therapy.",
+    "domain": "airway_ultrasound",
+    "id": 497
+  },
+  {
+    "chapter": 24,
+    "front": "Why is crisis imaging during no flow not a baseline?",
+    "back": "It reflects the arrest state. Repeat airway, lung, and cardiac assessment after return of circulation.",
+    "domain": "airway_ultrasound",
+    "id": 498
+  },
+  {
+    "chapter": 24,
+    "front": "What is the safer phrase than the scan is negative?",
+    "back": "State the domains, sites, adequacy, and findings obtained. Unseen territory remains unresolved.",
+    "domain": "airway_ultrasound",
+    "id": 499
+  },
+  {
+    "chapter": 24,
+    "front": "When should escalation begin?",
+    "back": "While the scan is still being integrated if delay matters, without waiting for all four domains.",
+    "domain": "airway_ultrasound",
+    "id": 500
+  }
+]
